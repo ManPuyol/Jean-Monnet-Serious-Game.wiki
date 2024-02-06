@@ -6,7 +6,7 @@ La aplicación abarca los módulos de la cátedra, algunos de estos son:
 - El Marco Jurídico de la Unión Europea y su traslación de la trayectoria de la Política de Telecomunicaciones.
 ## Requisitos funcionales
 
-- El usuario debe poder registrarse e iniciar sesión con su correo electrónico y contraseña, o con su cuenta de Google o Facebook.
+- El usuario debe poder registrarse e iniciar sesión
 - El usuario debe poder ver los módulos y temas disponibles, y seleccionar el que quiera estudiar.
 - El usuario debe poder tomar cuestionarios con preguntas y respuestas relacionadas con el tema seleccionado. El número y el tipo de preguntas deben variar según el nivel de dificultad del tema y el rendimiento previo del usuario.
 - El usuario debe poder responder a las preguntas del cuestionario, seleccionando una de las opciones posibles, marcando verdadero o falso.
@@ -21,9 +21,9 @@ La aplicación abarca los módulos de la cátedra, algunos de estos son:
 - El sistema debe tener una interfaz de usuario intuitiva, atractiva, y accesible.
 - El sistema debe tener un alto rendimiento, minimizando el tiempo de carga, el consumo de recursos, y los errores.
 
-## Extras
+## Extras 
 
-### Modo historia
+### Modo historia 📜
 
 Este extra consiste en ofrecer al usuario una experiencia de aprendizaje más inmersiva y divertida, mediante la narración de historias relacionadas con los temas de la cátedra. El usuario podrá entrar en una “conversación” tipo chat con un personaje ficticio, que le planteará un problema y le hará preguntas para resolverlo. 
 
@@ -37,7 +37,7 @@ Los requisitos funcionales de este extra son los siguientes:
 - El usuario debe poder responder a las preguntas o comentarios del personaje, seleccionando una de las opciones que le ofrece el sistema. El sistema debe mostrar la opción seleccionada por el usuario, y la reacción del personaje.
 - El sistema debe llevar un control del estado de la historia, y variar el desarrollo y el final de la misma según las respuestas del usuario.
 - El sistema debe mostrar al usuario el final de la historia, con una retroalimentación sobre su rendimiento, una puntuación, y una insignia o recompensa si la ha completado con éxito.
-### Amigos
+### Amigos 👥
 
 Este extra consiste en permitir al usuario interactuar con otros usuarios de la aplicación, y crear una comunidad de aprendizaje. El usuario podrá agregar amigos, ver su progreso. 
 
@@ -76,14 +76,14 @@ Este extra consiste en ofrecer al usuario una motivación extra para seguir apre
 
 - El sistema debe otorgar puntos o insignias especiales al usuario si completa el desafío semanal, o si obtiene una de las mejores puntuaciones.
 
-### Modo duelo
+### Modo duelo ⚔️
 
 Este extra consiste en ofrecer al usuario la posibilidad de competir con sus amigos o con otros usuarios en un cuestionario en tiempo real, al estilo de Kahoot. El usuario podrá crear o unirse a una sala de duelo, donde se enfrentará a otros usuarios en un cuestionario sobre un tema elegido. El usuario podrá ver su posición en el ranking, y ganar puntos o perderlos según su rendimiento.
 
 Los requisitos funcionales de este extra son los siguientes:
-  - El usuario debe poder acceder al modo duelo desde el menú principal de la aplicación, o desde el modo amigos.
-  - El usuario debe poder crear una sala de duelo, donde podrá elegir el tema, el número y el tipo de preguntas, y el tiempo límite para responder. El usuario podrá invitar a sus amigos o a otros usuarios a unirse a la sala, o dejarla abierta al público.
-  - El usuario debe poder unirse a una sala de duelo creada por otro usuario, si hay plazas disponibles y cumple los requisitos de nivel y tema.
-  - El sistema debe iniciar el duelo cuando haya un número mínimo de usuarios en la sala, o cuando el creador de la sala lo indique. El sistema debe mostrar a los usuarios las preguntas y las opciones de respuesta, y el tiempo restante para responder.
-  - El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
-  - El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
+- El usuario debe poder acceder al modo duelo desde el menú principal de la aplicación, o desde el modo amigos.
+- El usuario debe poder crear una sala de duelo, donde podrá elegir el tema, el número y el tipo de preguntas, y el tiempo límite para responder. El usuario podrá invitar a sus amigos o a otros usuarios a unirse a la sala, o dejarla abierta al público.
+- El usuario debe poder unirse a una sala de duelo creada por otro usuario, si hay plazas disponibles y cumple los requisitos de nivel y tema.
+- El sistema debe iniciar el duelo cuando haya un número mínimo de usuarios en la sala, o cuando el creador de la sala lo indique. El sistema debe mostrar a los usuarios las preguntas y las opciones de respuesta, y el tiempo restante para responder.
+- El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
+- El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
