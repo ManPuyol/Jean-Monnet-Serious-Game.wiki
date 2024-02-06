@@ -37,6 +37,31 @@ Los requisitos funcionales de este extra son los siguientes:
 - El usuario debe poder responder a las preguntas o comentarios del personaje, seleccionando una de las opciones que le ofrece el sistema. El sistema debe mostrar la opción seleccionada por el usuario, y la reacción del personaje.
 - El sistema debe llevar un control del estado de la historia, y variar el desarrollo y el final de la misma según las respuestas del usuario.
 - El sistema debe mostrar al usuario el final de la historia, con una retroalimentación sobre su rendimiento, una puntuación, y una insignia o recompensa si la ha completado con éxito.
+
+```mermaid
+    graph TD
+    subgraph Historia
+        IntroduccionHistoria --> PrimeraBifurcacion
+        PrimeraBifurcacion --> choice1
+        choice1 -->|CaminoA| Respuesta1
+        choice1 -->|CaminoB| Respuesta2
+
+        Respuesta1 --> SegundaBifurcacion
+        SegundaBifurcacion --> choice2
+        choice2 -->|CaminoA| Respuesta1.1
+        choice2 -->|CaminoB| Respuesta1.2
+
+        Respuesta2 --> TerceraBifurcacion
+        TerceraBifurcacion --> choice3
+        choice3 -->|CaminoA| Respuesta2.1
+        choice3 -->|CaminoB| Respuesta2.2
+
+        Respuesta1.1 --> FinalIncorrecto
+        Respuesta1.2 --> FinalIncorrecto
+        Respuesta2.1 --> FinalIncorrecto
+        Respuesta2.2 --> FinalCorrecto
+    end
+```
 ### Amigos 👥
 
 Este extra consiste en permitir al usuario interactuar con otros usuarios de la aplicación, y crear una comunidad de aprendizaje. El usuario podrá agregar amigos, ver su progreso. 
