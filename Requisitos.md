@@ -21,9 +21,9 @@ La aplicación abarca los módulos de la cátedra, algunos de estos son:
 - El sistema debe tener una interfaz de usuario intuitiva, atractiva, y accesible.
 - El sistema debe tener un alto rendimiento, minimizando el tiempo de carga, el consumo de recursos, y los errores.
 
-## Extras
+## Extras 
 
-### Modo historia
+### Modo historia 📜
 
 Este extra consiste en ofrecer al usuario una experiencia de aprendizaje más inmersiva y divertida, mediante la narración de historias relacionadas con los temas de la cátedra. El usuario podrá entrar en una “conversación” tipo chat con un personaje ficticio, que le planteará un problema y le hará preguntas para resolverlo. 
 
@@ -37,7 +37,7 @@ Los requisitos funcionales de este extra son los siguientes:
 - El usuario debe poder responder a las preguntas o comentarios del personaje, seleccionando una de las opciones que le ofrece el sistema. El sistema debe mostrar la opción seleccionada por el usuario, y la reacción del personaje.
 - El sistema debe llevar un control del estado de la historia, y variar el desarrollo y el final de la misma según las respuestas del usuario.
 - El sistema debe mostrar al usuario el final de la historia, con una retroalimentación sobre su rendimiento, una puntuación, y una insignia o recompensa si la ha completado con éxito.
-### Amigos
+### Amigos 👥
 
 Este extra consiste en permitir al usuario interactuar con otros usuarios de la aplicación, y crear una comunidad de aprendizaje. El usuario podrá agregar amigos, ver su progreso. 
 
@@ -46,7 +46,7 @@ Los requisitos funcionales de este extra son los siguientes:
 - El usuario debe poder enviar una solicitud de amistad a otro usuario, y aceptar o rechazar las solicitudes que reciba.
 - El usuario debe poder ver la lista de sus amigos, y acceder a su perfil, donde podrá ver su nombre, foto, nivel, progreso, insignias, y recompensas.
 - El usuario debe poder bloquear o eliminar a otro usuario de su lista de amigos, si lo desea.
-### Modo duelo
+### Modo duelo ⚔️
 
 Este extra consiste en ofrecer al usuario la posibilidad de competir con sus amigos o con otros usuarios en un quiz en tiempo real, al estilo de Kahoot. El usuario podrá crear o unirse a una sala de duelo, donde se enfrentará a otros usuarios en un quiz sobre un tema elegido. El usuario podrá ver su posición en el ranking, y ganar puntos o perderlos según su rendimiento.
 
