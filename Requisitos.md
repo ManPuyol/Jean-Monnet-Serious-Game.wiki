@@ -55,5 +55,28 @@ Los requisitos funcionales de este extra son los siguientes:
     - El usuario debe poder crear una sala de duelo, donde podrá elegir el tema, el número y el tipo de preguntas, y el tiempo límite para responder. El usuario podrá invitar a sus amigos o a otros usuarios a unirse a la sala, o dejarla abierta al público.
     - El usuario debe poder unirse a una sala de duelo creada por otro usuario, si hay plazas disponibles y cumple los requisitos de nivel y tema.
     - El sistema debe iniciar el duelo cuando haya un número mínimo de usuarios en la sala, o cuando el creador de la sala lo indique. El sistema debe mostrar a los usuarios las preguntas y las opciones de respuesta, y el tiempo restante para responder.
+    * Modo historia. En la que se desarrolla una historia y el usuario tiene la capacidad de interactuar directamente sobre ella, con una estructura similar a:
+<br>
+
+![](https://github.com/ManPuyol/Jean-Monet-Serious-Game/blob/main/out/Dani/modoHistoria/Historia.png)
+
+<br>
+
+* Resumen de la cuenta. Un esquema de la cuenta, mostrando gráficamente los distintos avances en las distintas asignaturas/unidades didácticas/tema.
+<br>
+
+* Modo difícil. Test extras que se podrían añadir con complicaciones suplementarias, tales como contador de tiempo, preguntas más "difíciles"... etc.
+<br>
+
+* Desafíos semanales
+<br>
+
+* Amigos
+<br>
+
+* Modo duelo (?)
+
+
     - El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
     - El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
+
