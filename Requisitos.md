@@ -1,4 +1,4 @@
-El propósito de la aplicación es ofrecer una herramienta educativa y lúdica para los estudiantes de la  [Cátedra Jean Monnet de Política, Comunicaciones y Sociedad de la Información](https://www.uneatlantico.es/escuela-politecnica-superior/catedra-jean-monnet-politica-comunicaciones-y-sociedad-informacion#group-plan-de-estudios) . La aplicación pretende facilitar el aprendizaje y la evaluación de los contenidos de la cátedra mediante quizzes interactivos a los alumnos de instituto. La aplicación ofrecera hacer preguntas de opción múltiple y preguntas de verdadero o falso. 
+El propósito de la aplicación es ofrecer una herramienta educativa y lúdica para los estudiantes de la  [Cátedra Jean Monnet de Política, Comunicaciones y Sociedad de la Información](https://www.uneatlantico.es/escuela-politecnica-superior/catedra-jean-monnet-politica-comunicaciones-y-sociedad-informacion#group-plan-de-estudios) . La aplicación pretende facilitar el aprendizaje y la evaluación de los contenidos de la cátedra mediante cuestionarios interactivos a los alumnos de instituto. La aplicación ofrecera hacer preguntas de opción múltiple y preguntas de verdadero o falso. 
 
 La aplicación abarca los módulos de la cátedra, algunos de estos son: 
 - Las Telecomunicaciones
@@ -57,13 +57,3 @@ Los requisitos funcionales de este extra son los siguientes:
     - El sistema debe iniciar el duelo cuando haya un número mínimo de usuarios en la sala, o cuando el creador de la sala lo indique. El sistema debe mostrar a los usuarios las preguntas y las opciones de respuesta, y el tiempo restante para responder.
     - El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
     - El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
-
-# Modelo del dominio
-
-```mermaid
-classDiagram
-    direction LR
-    Quizzes -- Usuarios : Toman
-    Usuarios -- Usuarios : Conocen otros
-    Usuarios -- Progreso : Tienen
-```
