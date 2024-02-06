@@ -51,9 +51,9 @@ Los requisitos funcionales de este extra son los siguientes:
 Este extra consiste en ofrecer al usuario la posibilidad de competir con sus amigos o con otros usuarios en un quiz en tiempo real, al estilo de Kahoot. El usuario podrá crear o unirse a una sala de duelo, donde se enfrentará a otros usuarios en un quiz sobre un tema elegido. El usuario podrá ver su posición en el ranking, y ganar puntos o perderlos según su rendimiento.
 
 Los requisitos funcionales de este extra son los siguientes:
-    - El usuario debe poder acceder al modo duelo desde el menú principal de la aplicación, o desde el modo amigos.
-    - El usuario debe poder crear una sala de duelo, donde podrá elegir el tema, el número y el tipo de preguntas, y el tiempo límite para responder. El usuario podrá invitar a sus amigos o a otros usuarios a unirse a la sala, o dejarla abierta al público.
-    - El usuario debe poder unirse a una sala de duelo creada por otro usuario, si hay plazas disponibles y cumple los requisitos de nivel y tema.
-    - El sistema debe iniciar el duelo cuando haya un número mínimo de usuarios en la sala, o cuando el creador de la sala lo indique. El sistema debe mostrar a los usuarios las preguntas y las opciones de respuesta, y el tiempo restante para responder.
-    - El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
-    - El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
+  - El usuario debe poder acceder al modo duelo desde el menú principal de la aplicación, o desde el modo amigos.
+  - El usuario debe poder crear una sala de duelo, donde podrá elegir el tema, el número y el tipo de preguntas, y el tiempo límite para responder. El usuario podrá invitar a sus amigos o a otros usuarios a unirse a la sala, o dejarla abierta al público.
+  - El usuario debe poder unirse a una sala de duelo creada por otro usuario, si hay plazas disponibles y cumple los requisitos de nivel y tema.
+  - El sistema debe iniciar el duelo cuando haya un número mínimo de usuarios en la sala, o cuando el creador de la sala lo indique. El sistema debe mostrar a los usuarios las preguntas y las opciones de respuesta, y el tiempo restante para responder.
+  - El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
+  - El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
