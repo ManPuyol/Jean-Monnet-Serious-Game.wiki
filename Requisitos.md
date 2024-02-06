@@ -6,7 +6,7 @@ La aplicación abarca los módulos de la cátedra, algunos de estos son:
 - El Marco Jurídico de la Unión Europea y su traslación de la trayectoria de la Política de Telecomunicaciones.
 ## Requisitos funcionales
 
-- El usuario debe poder registrarse e iniciar sesión con su correo electrónico y contraseña, o con su cuenta de Google o Facebook.
+- El usuario debe poder registrarse e iniciar sesión
 - El usuario debe poder ver los módulos y temas disponibles, y seleccionar el que quiera estudiar.
 - El usuario debe poder tomar cuestionarios con preguntas y respuestas relacionadas con el tema seleccionado. El número y el tipo de preguntas deben variar según el nivel de dificultad del tema y el rendimiento previo del usuario.
 - El usuario debe poder responder a las preguntas del quiz, seleccionando una de las opciones posibles, marcando verdadero o falso.
