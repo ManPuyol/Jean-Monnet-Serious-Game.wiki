@@ -15,7 +15,7 @@ classDiagram
     Temas -- Cuestionarios : Contienen
 ```
 
-## Casos de uso
+# Casos de uso
 ```mermaid
   graph LR;
     Tiempo --> OL;
