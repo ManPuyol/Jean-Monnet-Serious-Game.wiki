@@ -4,13 +4,13 @@
 classDiagram
     direction TB
     Usuarios <|-- Profesores
-    Usuarios <|-- Alumno
+    Usuarios <|-- Alumnos
     Usuarios -- Usuarios : Conocen otros
-    Alumno -- Logros : Tienen 
+    Alumnos -- Logros : Tienen 
     Profesores -- Asignaturas : Crean
     Profesores -- Cuestionarios : Crean
     Profesores -- Temas : Crean
-    Alumno -- Asignaturas : Toman
+    Alumnos -- Asignaturas : Toman
     Asignaturas -- Temas : Contienen
     Temas -- Cuestionarios : Contienen
 ```
