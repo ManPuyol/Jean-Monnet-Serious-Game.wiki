@@ -24,6 +24,7 @@ classDiagram
     Profesor --> AsigAlu;
     Profesor --> CreCues;
     Alumno --> VerCues;
+    Alumno --> VerTemas;
     Alumno --> ReaCues;
     Alumno --> VerPerf;
     Alumno --> AgAmigo;
@@ -44,6 +45,7 @@ classDiagram
       end
 
       subgraph AlumnoAct
+        VerTemas["Ver temas"]
         VerCues["Ver cuestionarios"]
         ReaCues["Realizar cuestionario"]
         VerPerf["Ver perfil (progreso, logros...)"]
