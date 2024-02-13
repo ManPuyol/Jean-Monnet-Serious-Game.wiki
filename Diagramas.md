@@ -1,6 +1,5 @@
 # Modelo del dominio
 
-## Diagrama de clases
 ```mermaid
 classDiagram
     direction TB
