@@ -72,7 +72,7 @@ Los requisitos funcionales de este extra son los siguientes:
 - El usuario debe poder ver la lista de sus amigos, y acceder a su perfil, donde podrá ver su nombre, foto, nivel, progreso, insignias, y recompensas.
 - El usuario debe poder bloquear o eliminar a otro usuario de su lista de amigos, si lo desea.
 
-### Modo difícil
+### Modo difícil 🔥
 Este extra consiste en ofrecer al usuario un mayor reto y una mayor recompensa al realizar los cuestionarios. El usuario podrá activar el modo difícil y tendrá que enfrentarse a complicaciones suplementarias, tales como un contador de tiempo, preguntas más "difíciles", o penalizaciones por errores. El usuario podrá ganar más puntos o insignias si completa el cuestionario en modo difícil. 
 
 Los requisitos funcionales de este extra son los siguientes:
@@ -118,23 +118,23 @@ Los requisitos funcionales de este extra son los siguientes:
 
 ### Asignatura
 
-Definición formal: Cada una de las asignaturas que enseñan en un centro docente o forman un plan académico de estudios.
+Definición formal: _Cada una de las asignaturas que enseñan en un centro docente o forman un plan académico de estudios_.
 
 En este ámbito sería algo como una categoría específico de conocimiento, funcionando como unidad organizativa que agrupa contenido relacionado.
 
 El modelo entidad-relación sería de la siguiente forma en la estructura:
 
-![](https://github.com/ManPuyol/Jean-Monet-Serious-Game/blob/main/out/Dani/relacionAsign-UD/AUD.png)
+![Diagrama de asignatura](https://github.com/ManPuyol/Jean-Monet-Serious-Game/blob/main/out/Dani/relacionAsign-UD/AUD.png)
 
 ### Unidad didáctica
 
-Definición formal: Es la planificación de lsa actividades de aprendizaje en relación con el resto de elementos de la programación docente.
+Definición formal: _Es la planificación de lsa actividades de aprendizaje en relación con el resto de elementos de la programación docente_.
 
 En este ámbito estaría relacionado a la creación de una estructura educativa, que se utilizaría de manera organizativa y para planificar el proceso de enseñanza-aprendizaje de un contexto específico. Compuesto de varios temas o unidades más pequeás, agrupados de manera coherente y secuencial para abordar un objetivo educativo general.
 
 ### Tema
 
-Definición formal: Cad una de las unidades de contenido en que se divide un programa de estudios o de una oposición, o un libro de texto.
+Definición formal: _Cada una de las unidades de contenido en que se divide un programa de estudios o de una oposición, o un libro de texto_.
 
 En este ámbito es un área específica de contenido o conocimiento, que se aborda de manera individual dentro de cada unidad didáctica. Son pequeñas unidades que componene el plan de estudios y se centran en un conjunto particular de conceptos, habilidades o información.
 
