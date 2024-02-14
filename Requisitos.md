@@ -124,8 +124,6 @@ En este ámbito sería algo como una categoría específico de conocimiento, fun
 
 El modelo entidad-relación sería de la siguiente forma en la estructura:
 
-![Diagrama de asignatura](https://github.com/ManPuyol/Jean-Monet-Serious-Game/blob/main/out/Dani/relacionAsign-UD/AUD.png)
-
 ### Unidad didáctica
 
 Definición formal: _Es la planificación de lsa actividades de aprendizaje en relación con el resto de elementos de la programación docente_.
