@@ -124,12 +124,6 @@ En este ámbito sería algo como una categoría específico de conocimiento, fun
 
 El modelo entidad-relación sería de la siguiente forma en la estructura:
 
-### Unidad didáctica
-
-Definición formal: _Es la planificación de lsa actividades de aprendizaje en relación con el resto de elementos de la programación docente_.
-
-En este ámbito estaría relacionado a la creación de una estructura educativa, que se utilizaría de manera organizativa y para planificar el proceso de enseñanza-aprendizaje de un contexto específico. Compuesto de varios temas o unidades más pequeás, agrupados de manera coherente y secuencial para abordar un objetivo educativo general.
-
 ### Tema
 
 Definición formal: _Cada una de las unidades de contenido en que se divide un programa de estudios o de una oposición, o un libro de texto_.
