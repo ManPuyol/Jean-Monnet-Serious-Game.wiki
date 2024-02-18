@@ -84,3 +84,15 @@ classDiagram
 ```
 
 ## Profesor
+
+```mermaid
+  graph LR;
+    Profesor((Profesor))
+    Profesor --> CrearAsignatura[Crear asignatura]
+    Profesor --> VerMisAsignaturas
+    VerMisAsignaturas --> CrearTemas[Crear tema]
+    Profesor --> AsignarAlumno[Asignar alumno a asignatura]
+    VerTemas --> CrearCuestionario[Crear cuestionario]
+    VerMisAsignaturas --> VerTemas
+    VerTemas --> VerCuestionarios
+```
