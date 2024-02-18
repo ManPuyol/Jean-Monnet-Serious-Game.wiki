@@ -23,6 +23,7 @@ classDiagram
     Profesor --> CreTe;
     Profesor --> AsigAlu;
     Profesor --> CreCues;
+    Profesor --> VerCuestionarios;
     Alumno --> VerCues;
     Alumno --> VerTemas;
     Alumno --> VerMisAsignatiras;
@@ -34,19 +35,20 @@ classDiagram
     Alumno --> VerAmigo;
     Alumno --> EnvSol;
 
-    subgraph System
+    subgraph Systema
       subgraph Logros
         OL["Otorgar logros"]
       end
 
-      subgraph ProfesorAct
+      subgraph Acciones_Profesor
         CreAs["Crear asignatura"]
         CreTe["Crear temas"]
         AsigAlu["Asignar alumno a asignatura"]
         CreCues["Crear cuestionario (tema, asignatura)"]
+        VerCuestionarios
       end
 
-      subgraph AlumnoAct
+      subgraph Acciones_Alumno
         VerMisAsignatiras["Ver mis asignaturas"]
         VerTemas["Ver temas de asignatura"]
         VerCues["Ver cuestionarios"]
@@ -56,10 +58,10 @@ classDiagram
       end
 
       subgraph Extras
-        AgAmigo["Agregar amigo"]
         BusAmigo["Buscar amigo"]
         VerAmigo["Ver perfil amigo"]
         EnvSol["Enviar solicitud amistad"]
+        AgAmigo["Aceptar solicitud amistad"]
       end
     end
 ```
