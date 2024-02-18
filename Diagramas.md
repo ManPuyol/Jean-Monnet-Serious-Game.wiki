@@ -63,3 +63,24 @@ classDiagram
       end
     end
 ```
+
+# Contexto
+
+## Alumno
+```mermaid
+  graph LR;
+    Usuario((Alumno))
+    Usuario --> VerMisAsignaturas[Ver mis asignaturas]
+    VerMisAsignaturas --> VerTemas[Ver temas de asignatura]
+    VerTemas --> VerCuestionarios[Ver cuestionarios]
+    VerCuestionarios --> IniciarCuestionario[Iniciar cuestionario]
+    IniciarCuestionario --> ResponderPregunta[Responder preguntas]
+    ResponderPregunta --> VerCuestionarios
+    Usuario --> VerPerfil[Ver perfil]
+    VerPerfil --> AgregarAmigo[Aceptar solicitud amistad]
+    Usuario --> BuscarAmigo[Buscar amigo]
+    BuscarAmigo --> VerPerfilAmigo[Ver perfil amigo]
+    VerPerfilAmigo --> EnviarSolicitud[Enviar solicitud amistad]
+```
+
+## Profesor
