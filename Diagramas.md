@@ -65,6 +65,11 @@ classDiagram
       end
     end
 ```
+# Detalle de casos de uso
+
+## Crear asignatura
+
+![](/images/ProcesarDatos.png)
 
 # Contexto
 
