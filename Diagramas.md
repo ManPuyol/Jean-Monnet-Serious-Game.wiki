@@ -69,7 +69,7 @@ classDiagram
 
 ## Crear asignatura
 
-![](/images/ProcesarDatos.png)
+![ff](/images/ProcesarDatos.png)
 
 # Contexto
 
