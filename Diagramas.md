@@ -69,6 +69,23 @@ classDiagram
 
 ## Crear asignatura
 
+```mermaid
+stateDiagram
+    [*] --> CrearAsignatura : Profesor elige crear asigatura
+ 
+    state CrearAsignatura {
+
+        VistaAsignatura : 🖥️
+        
+        [*] --> VistaAsignatura  
+        note left of VistaAsignatura
+            El sistema solicita en formulario
+            - Nombre 
+        end note
+        VistaAsignatura --> [*] : Profesor envia formulario
+
+    }
+```
 ![Imagen de WhatsApp 2024-02-18 a las 12 43 44_9e0b1937](https://github.com/ManPuyol/Jean-Monet-Serious-Game/assets/102489316/af281920-d515-40ce-a8d2-3b4472d091e7)
 
 
