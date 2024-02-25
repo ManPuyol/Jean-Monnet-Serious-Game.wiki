@@ -165,3 +165,17 @@ stateDiagram
     VerMisAsignaturas --> VerTemas
     VerTemas --> VerCuestionarios
 ```
+
+
+```mermaid
+flowchart LR
+    Profesor((Profesor))
+    Profesor -->|Crear asignatura| CrearAsignatura[🖥️]
+    Profesor -->|Ver mis asignaturas| VerMisAsignaturas[🖥️]
+    VerMisAsignaturas -->|Crear tema| CrearTemas[🖥️]
+    Profesor -->|Asignar alumno a asignatura| AsignarAlumno[🖥️]
+    VerMisAsignaturas -->|Ver temas| VerTemas[🖥️]
+    VerMisAsignaturas -->|Crear cuestionario| CrearCuestionario[🖥️]
+    VerTemas -->|Crear pregunta| CrearPreguntas[🖥️]
+    VerTemas -->|Ver preguntas| VerPreguntas[🖥️]
+```
