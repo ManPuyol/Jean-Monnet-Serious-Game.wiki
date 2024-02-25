@@ -21,6 +21,7 @@ classDiagram
     Tiempo --> OL;
     Profesor --> CreAs;
     Profesor --> CreTe;
+    Profesor --> CrearPregunta;
     Profesor --> AsigAlu;
     Profesor --> CreCues;
     Profesor --> VerCuestionarios;
@@ -43,6 +44,7 @@ classDiagram
       subgraph Acciones_Profesor
         CreAs["Crear asignatura"]
         CreTe["Crear temas"]
+        CrearPregunta["Crear pregunta"]
         AsigAlu["Asignar alumno a asignatura"]
         CreCues["Crear cuestionario (tema, asignatura)"]
         VerCuestionarios
@@ -87,6 +89,48 @@ stateDiagram
     }
 ```
 ![Imagen de WhatsApp 2024-02-18 a las 12 43 44_9e0b1937](https://github.com/ManPuyol/Jean-Monet-Serious-Game/assets/102489316/af281920-d515-40ce-a8d2-3b4472d091e7)
+
+## Crear tema
+
+```mermaid
+stateDiagram
+     CrearAsignatura --> CrearTema : Profesor elige crear tema dentro de una asignatura
+ 
+    state CrearTema {
+
+        Vista : 🖥️
+        
+        [*] --> Vista  
+        note left of Vista
+            El sistema solicita en formulario
+            - Nombre 
+        end note
+        Vista --> [*] : Profesor envia formulario
+
+    }
+```
+
+## Crear pregunta
+
+```mermaid
+stateDiagram
+     CrearTema --> CrearPregunta : Profesor elige crear pregunta dentro de un tema
+ 
+    state CrearPregunta {
+
+        Vista : 🖥️
+        
+        [*] --> Vista  
+        note left of Vista
+            El sistema solicita en formulario
+            - Pregunta 
+            - Dificultad
+            - Respuestas posibles
+            - Respuesta correcta
+        end note
+        Vista --> [*] : Profesor envia formulario
+    }
+```
 
 
 # Contexto
