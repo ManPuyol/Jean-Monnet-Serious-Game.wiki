@@ -8,11 +8,14 @@ classDiagram
     Usuarios -- Usuarios : Conocen otros
     Alumnos -- Logros : Tienen 
     Profesores -- Asignaturas : Crean
-    Profesores -- Cuestionarios : Crean
     Profesores -- Temas : Crean
+    Profesores -- Preguntas : Crean
+    Profesores -- Cuestionarios : Crean
     Alumnos -- Asignaturas : Toman
     Asignaturas -- Temas : Contienen
-    Temas -- Cuestionarios : Contienen
+    Temas -- Preguntas : Contienen
+    Cuestionarios -- Temas : Contienen
+    Preguntas -- Cuestionarios : Contienen
 ```
 
 # Casos de uso
