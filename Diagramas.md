@@ -92,26 +92,30 @@ stateDiagram
     }
 
 ```
-![Imagen de WhatsApp 2024-02-18 a las 12 43 44_9e0b1937](https://github.com/ManPuyol/Jean-Monet-Serious-Game/assets/102489316/af281920-d515-40ce-a8d2-3b4472d091e7)
 
 ## Crear tema
 
 ```mermaid
 stateDiagram
-     CrearAsignatura --> CrearTema : Profesor elige crear tema dentro de una asignatura
+
+    CrearAsignatura --> CrearTema : Profesor elige crear tema dentro de una asignatura
  
     state CrearTema {
 
         Vista : 🖥️
+        state Validacion  <<choice>> 
         
         [*] --> Vista  
         note left of Vista
             El sistema solicita en formulario
             - Nombre 
         end note
-        Vista --> [*] : Profesor envia formulario
+        Vista --> Validacion : Profesor envia formulario
+        Validacion --> Vista : Tema ya existe
+        Validacion --> [*] : Tema valido
 
     }
+
 ```
 
 ## Crear pregunta
