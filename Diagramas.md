@@ -155,27 +155,26 @@ stateDiagram
 ## Profesor
 
 ```mermaid
-  graph LR;
-    Profesor((Profesor))
-    Profesor --> CrearAsignatura[Crear asignatura]
-    Profesor --> VerMisAsignaturas
-    VerMisAsignaturas --> CrearTemas[Crear tema]
-    Profesor --> AsignarAlumno[Asignar alumno a asignatura]
-    VerTemas --> CrearCuestionario[Crear cuestionario]
-    VerMisAsignaturas --> VerTemas
-    VerTemas --> VerCuestionarios
-```
+---
+title: Profesor 
+---
+flowchart TB 
+    Login -->|Login| VistaAsignatura[Listando Asignaturas]
+
+    VistaAsignatura -->|Crear asignatura| CrearAsignatura[ ]
+    VistaAsignatura -->|Asignar alumno a asignatura| VistaAsignatura
+    VistaAsignatura -->|Eliminar asignatura| VistaAsignatura
+    CrearAsignatura -->|Ver mis asignaturas| VistaAsignatura
+
+    VistaAsignatura -->|Ver temas| VistaTemas[Listando Temas]
+    VistaTemas -->|Eliminar tema| VistaTemas
+    VistaTemas -->|Crear tema| CrearTemas[ ]
+    CrearTemas -->|Ver temas| VistaTemas
 
 
-```mermaid
-flowchart LR
-    Profesor((Profesor))
-    Profesor -->|Crear asignatura| CrearAsignatura[🖥️]
-    Profesor -->|Ver mis asignaturas| VerMisAsignaturas[🖥️]
-    VerMisAsignaturas -->|Crear tema| CrearTemas[🖥️]
-    Profesor -->|Asignar alumno a asignatura| AsignarAlumno[🖥️]
-    VerMisAsignaturas -->|Ver temas| VerTemas[🖥️]
-    VerMisAsignaturas -->|Crear cuestionario| CrearCuestionario[🖥️]
-    VerTemas -->|Crear pregunta| CrearPreguntas[🖥️]
-    VerTemas -->|Ver preguntas| VerPreguntas[🖥️]
+    VistaTemas -->|Ver preguntas| VistaPreguntas[Vista Preguntas]
+    VistaPreguntas -->|Crear pregunta| VistaPreguntas
+    VistaPreguntas -->|Editar pregunta| VistaPreguntas
+    VistaPreguntas -->|Eliminar pregunta| VistaPreguntas
 ```
+
