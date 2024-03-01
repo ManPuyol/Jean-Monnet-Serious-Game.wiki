@@ -137,27 +137,24 @@ stateDiagram
 
 ## Alumno
 ```mermaid
-  graph LR;
-    Usuario((Alumno))
-    Usuario --> VerMisAsignaturas[Ver mis asignaturas]
-    VerMisAsignaturas --> VerTemas[Ver temas de asignatura]
-    VerTemas --> VerCuestionarios[Ver cuestionarios]
-    VerCuestionarios --> IniciarCuestionario[Iniciar cuestionario]
-    IniciarCuestionario --> ResponderPregunta[Responder preguntas]
-    ResponderPregunta --> VerCuestionarios
-    Usuario --> VerPerfil[Ver perfil]
-    VerPerfil --> AgregarAmigo[Aceptar solicitud amistad]
-    Usuario --> BuscarAmigo[Buscar amigo]
-    BuscarAmigo --> VerPerfilAmigo[Ver perfil amigo]
-    VerPerfilAmigo --> EnviarSolicitud[Enviar solicitud amistad]
+flowchart TB 
+    Login -->|Login| VistaAsignatura[Listando Asignaturas]
+    VistaAsignatura -->|Ver temas| VistaTemas[Listando Temas]
+    VistaTemas -->|Ver cuestionarios| VerCuestionarios[Listando Cuestionarios]
+    VerCuestionarios -->|Iniciar cuestionario| VistaCuestionario
+    VistaCuestionario -->|Responder preguntas| VistaCuestionario
+    VistaCuestionario -->|Ver cuestionarios| VerCuestionarios
+
+    VistaAsignatura -->|Ver perfil| VistaPerfil
+    VistaPerfil -->|Aceptar solicitud amistad| VistaPerfil
+    VistaPerfil -->|Buscar amigo| BuscarAmigo[Listando Usuarios]
+    BuscarAmigo -->|Ver perfil| VistaPerfil
+    BuscarAmigo -->|Enviar solicitud amistad| BuscarAmigo
 ```
 
 ## Profesor
 
 ```mermaid
----
-title: Profesor 
----
 flowchart TB 
     Login -->|Login| VistaAsignatura[Listando Asignaturas]
 
