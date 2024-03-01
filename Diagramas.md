@@ -10,7 +10,6 @@ classDiagram
     Profesores -- Asignaturas : Crean
     Profesores -- Temas : Crean
     Profesores -- Preguntas : Crean
-    Profesores -- Cuestionarios : Crean
     Alumnos -- Asignaturas : Toman
     Asignaturas -- Temas : Contienen
     Temas -- Preguntas : Contienen
@@ -26,7 +25,6 @@ classDiagram
     Profesor --> CreTe;
     Profesor --> CrearPregunta;
     Profesor --> AsigAlu;
-    Profesor --> CreCues;
     Profesor --> VerCuestionarios;
     Alumno --> VerCues;
     Alumno --> VerTemas;
@@ -49,7 +47,6 @@ classDiagram
         CreTe["Crear temas"]
         CrearPregunta["Crear pregunta"]
         AsigAlu["Asignar alumno a asignatura"]
-        CreCues["Crear cuestionario (tema, asignatura)"]
         VerCuestionarios
       end
 
