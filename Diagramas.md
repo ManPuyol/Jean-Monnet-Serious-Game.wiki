@@ -68,11 +68,13 @@ classDiagram
 
 ```mermaid
 stateDiagram
+
     [*] --> CrearAsignatura : Profesor elige crear asigatura
  
     state CrearAsignatura {
 
         VistaAsignatura : 🖥️
+        Paso2 : 🖥️
         state Validacion  <<choice>> 
         
         [*] --> VistaAsignatura  
@@ -82,7 +84,11 @@ stateDiagram
         end note
         VistaAsignatura --> Validacion : Profesor envia formulario
         Validacion --> VistaAsignatura : Asignatura ya exixte
-        Validacion --> [*] : Asignatura valida
+        Validacion --> Paso2 : Asignatura valida
+        note left of Paso2
+            El sistema guarda la nueva asignatura
+        end note
+        Paso2 --> [*] 
 
     }
 
@@ -127,6 +133,9 @@ stateDiagram
     state CrearPregunta {
 
         Vista : 🖥️
+        state Validacion  <<choice>> 
+        Paso2 : 🖥️
+
         
         [*] --> Vista  
         note left of Vista
@@ -136,7 +145,13 @@ stateDiagram
             - Respuestas posibles
             - Respuesta correcta
         end note
-        Vista --> [*] : Profesor envia formulario
+        Vista --> Validacion : Profesor envia formulario
+        Validacion --> Vista : Pregunta ya exixte
+        Validacion --> Paso2 : Pregunta valida
+        note left of Paso2
+            El sistema guarda la nueva pregunta
+        end note
+        Paso2 --> [*] 
     }
 ```
 
