@@ -20,12 +20,11 @@ classDiagram
 # Casos de uso
 ```mermaid
   graph LR;
-    Tiempo --> OL;
     Profesor --> CreAs;
     Profesor --> CreTe;
     Profesor --> CrearPregunta;
     Profesor --> AsigAlu;
-    Profesor --> VerCuestionarios;
+
     Alumno --> VerCues;
     Alumno --> VerTemas;
     Alumno --> VerMisAsignatiras;
@@ -38,16 +37,12 @@ classDiagram
     Alumno --> EnvSol;
 
     subgraph Systema
-      subgraph Logros
-        OL["Otorgar logros"]
-      end
 
       subgraph Acciones_Profesor
         CreAs["Crear asignatura"]
         CreTe["Crear temas"]
         CrearPregunta["Crear pregunta"]
         AsigAlu["Asignar alumno a asignatura"]
-        VerCuestionarios
       end
 
       subgraph Acciones_Alumno
