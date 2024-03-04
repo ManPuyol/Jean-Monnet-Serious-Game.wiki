@@ -97,17 +97,22 @@ stateDiagram
  
     state CrearTema {
 
-        Vista : 🖥️
+        Paso1 : 🖥️
+        Paso2 : 🖥️
         state Validacion  <<choice>> 
         
-        [*] --> Vista  
-        note left of Vista
+        [*] --> Paso1  
+        note left of Paso1
             El sistema solicita en formulario
             - Nombre 
         end note
-        Vista --> Validacion : Profesor envia formulario
-        Validacion --> Vista : Tema ya existe
-        Validacion --> [*] : Tema valido
+        Paso1 --> Validacion : Profesor envia formulario
+        Validacion --> Paso1 : Tema ya existe
+        Validacion --> Paso2 : Tema valido
+        note left of Paso2
+            El sistema guarda el nuevo tema
+        end note
+        Paso2 --> [*] 
 
     }
 
