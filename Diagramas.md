@@ -155,6 +155,91 @@ stateDiagram
     }
 ```
 
+## Ver temas
+
+```mermaid
+stateDiagram
+    Dashboard --> VerTemas : Alumno elige ver temas
+
+    state VerTemas {
+
+        Vista : 🖥️
+        
+        [*] --> Vista : El sistema muestra los cuestionarios
+        Vista --> [*]
+    }
+```
+
+## Ver cuestionarios
+
+```mermaid
+stateDiagram
+    Dashboard --> VerCuestionarios : Alumno elige ver cuestionarios
+
+    state VerCuestionarios {
+
+        Vista : 🖥️
+        
+        [*] --> Vista : El sistema muestra los cuestionarios
+        Vista --> [*] 
+    }
+```
+
+## Realizar cuestionarios
+
+```mermaid
+stateDiagram
+    VerCuestionarios --> RealizarCuestionario : Alumno elige realizar un cuestionario
+
+    state RealizarCuestionario {
+
+        Vista : 🖥️
+        state Validacion  <<choice>> 
+        Paso2 : 🖥️
+        Paso3 : 🖥️
+
+        [*] --> Vista  
+        note left of Vista
+            El sistema solicita las respuestas
+            del formulario
+        end note
+        Vista --> Validacion : Usuario rellena cuestionario
+        Validacion --> Vista : No está completo
+        Validacion --> Paso2 : Cuestionario finalizado
+        note left of Paso2
+            El sistema comprueba el cuestionario
+        end note
+
+        Paso2 --> Paso3 : El sistema muestra el resultado
+
+        Paso3 --> Vista : Repite cuestionario
+
+        note left of Paso3
+            El alumno elige si repetir cuestionario
+            o navegar a otra página
+        end note
+
+        Paso3 --> [*] : Finaliza
+
+
+    }
+```
+
+## Ver perfil
+
+```mermaid
+stateDiagram
+    Dashboard --> VerPerfil : Alumno elige ver su perfil
+
+    state VerPerfil {
+
+        Vista : 🖥️
+        
+        [*] --> Vista  : El sistema muestra perfil del usuario
+        Vista --> [*] 
+    }
+```
+
 
 # Contexto
 
