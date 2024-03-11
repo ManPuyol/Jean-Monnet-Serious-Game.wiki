@@ -282,4 +282,50 @@ flowchart TB
     VistaPreguntas -->|Editar pregunta| VistaPreguntas
     VistaPreguntas -->|Eliminar pregunta| VistaPreguntas
 ```
+# Diagrama Entidad-Relacion
 
+```mermaid
+erDiagram
+    USUARIOS {
+        string id PK
+        string nombre
+        string correo
+        string rol
+    }    
+    LOGROS {
+        string id PK
+        string nombre
+        string descripcion
+    }
+    ASIGNATURAS {
+        int id PK
+        string nombre
+        string descripcion
+        string fecha_de_creacion
+    }
+    TEMAS {
+        int id PK
+        int asignatura_id FK
+        string nombre
+        string fecha_de_creacion
+    }
+    PREGUNTAS {
+        int id PK
+        int pregunta_id FK
+        string enunciado
+        int dificultad
+        string fecha_de_creacion
+    }
+    RESPUESTAS {
+        int id PK
+        string rerspuesta
+    }
+
+
+    USUARIOS }|--|{ LOGROS : obtiene
+    ASIGNATURAS ||--|{ TEMAS : contieine
+    TEMAS ||--|{ PREGUNTAS : contieine
+    PREGUNTAS ||--|{ RESPUESTAS : contieine
+
+
+```
