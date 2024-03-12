@@ -285,7 +285,17 @@ flowchart TB
 # Diagrama Entidad-Relacion
 
 ```mermaid
-erDiagram
+erDiagram 
+    IDIOMAS {
+        int id
+        string recurso_id FK
+    }
+    RECURSOS {
+        int id
+        string token
+        int idioma_id FK
+        string recurso
+    }
     USUARIOS {
         string id PK
         string nombre
@@ -294,39 +304,74 @@ erDiagram
     }    
     LOGROS {
         string id PK
-        string nombre
-        string descripcion
+        int recurso_id FK "Nombre"
+        int recurso_id FK "Descripcion"
     }
     ASIGNATURAS {
         int id PK
         string nombre
         string descripcion
-        string fecha_de_creacion
+        int recurso_id FK "Nombre"
+        boolean activo
+        date fecha_de_creacion
     }
     TEMAS {
         int id PK
         int asignatura_id FK
-        string nombre
-        string fecha_de_creacion
+        int recurso_id FK "Nombre"
+        boolean activo
+        date fecha_de_creacion
     }
     PREGUNTAS {
         int id PK
         int tema_id FK
-        int respuesta_correcta_id FK
-        string enunciado
+        int recurso FK "Enunciado"
         int dificultad
-        string fecha_de_creacion
+        boolean activo
+        date fecha_de_creacion
     }
     RESPUESTAS {
         int id PK
-        string rerspuesta
+        int pregunta_id PK
+        int recurso FK "Enunciado"
+        boolean correcta
+    }
+    CUESTIONARIOS {
+        int id PK
+        int user_id FK
+        decimal(5-2) aciertos
+        string meta_datos "Respuestas correctas"
+    }
+    DETALLE_CUESTIONARIO {
+        int id PK
+        int cuestionario_id FK
+        int user_id FK
+        int pregunta_id PK
+        int tema_id FK
+        int respuesta_id PK
+        boolean correcta
     }
 
+    LOGROS ||--|| RECURSOS : contieine
+    ASIGNATURAS ||--|| RECURSOS : contieine
+    TEMAS ||--|| RECURSOS : contieine
+    PREGUNTAS ||--|| RECURSOS : contieine
+    RESPUESTAS ||--|| RECURSOS : contieine
 
     USUARIOS }|--|{ LOGROS : obtiene
+    USUARIOS }|--|{ ASIGNATURAS : cursa
+    USUARIOS }|--|{ TEMAS : desbloquea
+    USUARIOS ||--|{ CUESTIONARIOS : resuelve
+
+    CUESTIONARIOS ||--|{ DETALLE_CUESTIONARIO : contieine
+    DETALLE_CUESTIONARIO ||--|| USUARIOS : pertenecen
+    DETALLE_CUESTIONARIO ||--|| TEMAS : contieine
+    DETALLE_CUESTIONARIO ||--|| PREGUNTAS : contieine
+    DETALLE_CUESTIONARIO ||--|| RESPUESTAS : contieine
+
     ASIGNATURAS ||--|{ TEMAS : contieine
     TEMAS ||--|{ PREGUNTAS : contieine
     PREGUNTAS ||--|{ RESPUESTAS : contieine
-
-
+    
+    RECURSOS ||--|| IDIOMAS : contieine
 ```
