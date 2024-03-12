@@ -311,7 +311,8 @@ erDiagram
     }
     PREGUNTAS {
         int id PK
-        int pregunta_id FK
+        int tema_id FK
+        int respuesta_correcta_id FK
         string enunciado
         int dificultad
         string fecha_de_creacion
