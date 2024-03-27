@@ -290,50 +290,44 @@ erDiagram
         int id
         string recurso_id FK
     }
-    RECURSOS {
-        int id
-        string token
-        int idioma_id FK
-        string recurso
-    }
     USUARIOS {
         string id PK
-        string nombre
-        string correo
-        string rol
+        string name
+        string password
+        string email
+        string role
     }    
     LOGROS {
-        string id PK
-        int recurso_id FK "Nombre"
-        int recurso_id FK "Descripcion"
+        int id PK
+        string name
+        string description
     }
     ASIGNATURAS {
         int id PK
-        string nombre
-        string descripcion
-        int recurso_id FK "Nombre"
-        boolean activo
+        string name
+        string description
+        boolean active
         date fecha_de_creacion
     }
     TEMAS {
         int id PK
         int asignatura_id FK
-        int recurso_id FK "Nombre"
-        boolean activo
+        string name
+        boolean active
         date fecha_de_creacion
     }
     PREGUNTAS {
         int id PK
         int tema_id FK
-        int recurso FK "Enunciado"
+        string question
         int dificultad
-        boolean activo
+        boolean active
         date fecha_de_creacion
     }
     RESPUESTAS {
         int id PK
         int pregunta_id PK
-        int recurso FK "Enunciado"
+        string answer
         boolean correcta
     }
     CUESTIONARIOS {
@@ -352,26 +346,19 @@ erDiagram
         boolean correcta
     }
 
-    LOGROS ||--|| RECURSOS : contieine
-    ASIGNATURAS ||--|| RECURSOS : contieine
-    TEMAS ||--|| RECURSOS : contieine
-    PREGUNTAS ||--|| RECURSOS : contieine
-    RESPUESTAS ||--|| RECURSOS : contieine
-
     USUARIOS }|--|{ LOGROS : obtiene
     USUARIOS }|--|{ ASIGNATURAS : cursa
     USUARIOS }|--|{ TEMAS : desbloquea
     USUARIOS ||--|{ CUESTIONARIOS : resuelve
 
-    CUESTIONARIOS ||--|{ DETALLE_CUESTIONARIO : contieine
-    DETALLE_CUESTIONARIO ||--|| USUARIOS : pertenecen
-    DETALLE_CUESTIONARIO ||--|| TEMAS : contieine
-    DETALLE_CUESTIONARIO ||--|| PREGUNTAS : contieine
-    DETALLE_CUESTIONARIO ||--|| RESPUESTAS : contieine
+    CUESTIONARIOS ||--|{ DETALLE_CUESTIONARIO : contains
+    DETALLE_CUESTIONARIO ||--|| USUARIOS : belongs
+    DETALLE_CUESTIONARIO ||--|| TEMAS : contains
+    DETALLE_CUESTIONARIO ||--|| PREGUNTAS : contains
+    DETALLE_CUESTIONARIO ||--|| RESPUESTAS : contains
 
-    ASIGNATURAS ||--|{ TEMAS : contieine
-    TEMAS ||--|{ PREGUNTAS : contieine
-    PREGUNTAS ||--|{ RESPUESTAS : contieine
+    ASIGNATURAS ||--|{ TEMAS : contains
+    TEMAS ||--|{ PREGUNTAS : contains
+    PREGUNTAS ||--|{ RESPUESTAS : contains
     
-    RECURSOS ||--|| IDIOMAS : contieine
 ```
