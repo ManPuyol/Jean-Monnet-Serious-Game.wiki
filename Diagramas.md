@@ -286,9 +286,9 @@ flowchart TB
 
 ```mermaid
 erDiagram 
-    IDIOMAS {
+    LANGUAGE {
         int id
-        string recurso_id FK
+        string language
     }
     USUARIOS {
         string id PK
@@ -360,5 +360,4 @@ erDiagram
     ASIGNATURAS ||--|{ TEMAS : contains
     TEMAS ||--|{ PREGUNTAS : contains
     PREGUNTAS ||--|{ RESPUESTAS : contains
-    
 ```
