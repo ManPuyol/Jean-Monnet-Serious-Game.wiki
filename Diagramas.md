@@ -290,74 +290,87 @@ erDiagram
         int id
         string language
     }
-    USUARIOS {
-        string id PK
+    USERS {
+        varchar id PK
         string name
         string password
         string email
         string role
+        date created_at
+        date updated_at
     }    
-    LOGROS {
+    ACHIEVEMENTS {
         int id PK
         string name
         string description
+        date created_at
+        date updated_at
     }
-    ASIGNATURAS {
+    SUBJECTS {
         int id PK
         string name
         string description
         boolean active
-        date fecha_de_creacion
+        date created_at
+        date updated_at
     }
-    TEMAS {
+    UNITS {
         int id PK
-        int asignatura_id FK
+        int subject_id FK
         string name
         boolean active
-        date fecha_de_creacion
+        date created_at
+        date updated_at
     }
-    PREGUNTAS {
+    QUESTIONS {
         int id PK
-        int tema_id FK
+        int unit_id FK
         string question
-        int dificultad
+        boolean hard
         boolean active
-        date fecha_de_creacion
+        date created_at
+        date updated_at
     }
-    RESPUESTAS {
+    ANSWERS {
         int id PK
-        int pregunta_id PK
+        int question_id PK
         string answer
-        boolean correcta
+        boolean correct
+        date created_at
+        date updated_at
     }
-    CUESTIONARIOS {
+    QUIZZES {
         int id PK
         int user_id FK
-        decimal(5-2) aciertos
-        string meta_datos "Respuestas correctas"
+        smallint score
+        varchar meta "Correct answer"
+        date created_at
+        date updated_at
     }
-    DETALLE_CUESTIONARIO {
+    QUIZ_DETAILS {
         int id PK
-        int cuestionario_id FK
+        int quiz_id FK
         int user_id FK
-        int pregunta_id PK
-        int tema_id FK
-        int respuesta_id PK
-        boolean correcta
+        int question_id PK
+        int unit_id FK
+        int answer_id PK
+        boolean correct
+        date created_at
+        date updated_at
     }
 
-    USUARIOS }|--|{ LOGROS : obtiene
-    USUARIOS }|--|{ ASIGNATURAS : cursa
-    USUARIOS }|--|{ TEMAS : desbloquea
-    USUARIOS ||--|{ CUESTIONARIOS : resuelve
+    USERS }|--|{ ACHIEVEMENTS : obtains
+    USERS }|--|{ SUBJECTS : takes
+    USERS }|--|{ UNITS : unlocks
+    USERS ||--|{ QUIZZES : takes
 
-    CUESTIONARIOS ||--|{ DETALLE_CUESTIONARIO : contains
-    DETALLE_CUESTIONARIO ||--|| USUARIOS : belongs
-    DETALLE_CUESTIONARIO ||--|| TEMAS : contains
-    DETALLE_CUESTIONARIO ||--|| PREGUNTAS : contains
-    DETALLE_CUESTIONARIO ||--|| RESPUESTAS : contains
+    QUIZZES ||--|{ QUIZ_DETAILS : contains
+    QUIZ_DETAILS ||--|| USERS : belongs
+    QUIZ_DETAILS ||--|| UNITS : contains
+    QUIZ_DETAILS ||--|| QUESTIONS : contains
+    QUIZ_DETAILS ||--|| ANSWERS : contains
 
-    ASIGNATURAS ||--|{ TEMAS : contains
-    TEMAS ||--|{ PREGUNTAS : contains
-    PREGUNTAS ||--|{ RESPUESTAS : contains
+    SUBJECTS ||--|{ UNITS : contains
+    UNITS ||--|{ QUESTIONS : contains
+    QUESTIONS ||--|{ ANSWERS : contains
 ```
