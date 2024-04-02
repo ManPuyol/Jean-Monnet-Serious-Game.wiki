@@ -319,6 +319,7 @@ erDiagram
         int subject_id FK
         string name
         boolean active
+        smallint questions_per_quiz
         date created_at
         date updated_at
     }

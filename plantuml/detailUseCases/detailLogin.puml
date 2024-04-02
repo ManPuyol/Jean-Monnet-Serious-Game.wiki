@@ -1,0 +1,52 @@
+@startuml detailLogin
+
+skinparam state {
+  BackgroundColor #faf4b4
+  BorderColor #c90000
+}
+
+skinparam note {
+  BackgroundColor #f5f5f5
+}
+
+title Detail use case Login
+
+skinparam linetype polyline
+
+START -[#green]-> Login 
+note on link
+  **User requests:**
+  - Log in
+end note
+
+state Login {
+    state 1 as " "
+    state 2 as " "
+    state 3 as " "
+
+    [*] -[#green]-> 1
+    1 -[#green]-> 2
+    note on link
+        **System requests:**
+        - User
+        - Password
+    end note
+
+    2 -[#green]-> 3
+    note on link
+        **User provides:**
+        - User
+        - Password
+    end note
+
+    3 -[#red]-> 1
+    note on link
+        [User and password non-existent]
+    end note
+    3 -[#green]-> [*]
+}
+
+Login -[#green]-> Dashboard
+
+
+@enduml

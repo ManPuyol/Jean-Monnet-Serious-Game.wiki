@@ -1,0 +1,18 @@
+@startuml useCasesLogin
+
+title Use cases Login
+
+left to right direction
+
+actor User as U
+actor Non_Registered_User as NRU
+
+rectangle "Webpage" {
+    usecase "Login" as login
+    usecase "Register" as register
+}
+
+U --> login
+NRU --> register
+
+@enduml

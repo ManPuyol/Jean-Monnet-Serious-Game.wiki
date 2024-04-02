@@ -1,0 +1,25 @@
+@startuml useCasesStudent
+
+title Use cases Student
+
+left to right direction
+
+actor Student 
+
+rectangle "Use cases student"{
+    usecase "See subjects" as SeeSub
+    usecase "See units of subject" as SeeUn
+    usecase "See quizzes" as SeeQ
+    usecase "Start quiz" as StQ
+    usecase "Answer question" as AnQ
+    usecase "See profile" as SeeP
+}
+
+Student --> SeeSub
+Student --> SeeUn
+Student --> SeeQ
+Student --> StQ
+Student --> AnQ
+Student --> SeeP
+
+@enduml

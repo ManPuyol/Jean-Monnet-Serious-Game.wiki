@@ -1,0 +1,19 @@
+@startuml useCasesTeacher
+
+title Use cases Teacher
+
+left to right direction
+
+actor Teacher
+
+rectangle "Use cases student"{
+    usecase "Create subject" as CrS
+    usecase "Create unit" as CrU
+    usecase "Create question" as CrQ
+}
+
+Teacher --> CrS
+Teacher --> CrU
+Teacher --> CrQ
+
+@enduml

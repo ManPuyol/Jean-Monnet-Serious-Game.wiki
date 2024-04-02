@@ -1,0 +1,15 @@
+@startuml Classes
+
+User -- Student 
+User -- Teacher 
+Student -- Achievement : Gets >
+Student -- Subject : Takes >
+Teacher -- Subject : Creates >
+Teacher -- Unit : Creates >
+Subject -- Unit : Contains >
+Unit -- Question : Contains >
+Teacher -- Question : Creates >
+Unit -- Quiz : Contains <
+Question -- Quiz : Contains <
+
+@enduml
