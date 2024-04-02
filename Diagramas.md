@@ -1,68 +1,28 @@
 # Modelo del dominio
 
-```mermaid
-classDiagram
-    direction TB
-    Usuarios <|-- Profesores
-    Usuarios <|-- Alumnos
-    Usuarios -- Usuarios : Conocen otros
-    Alumnos -- Logros : Tienen 
-    Profesores -- Asignaturas : Crean
-    Profesores -- Temas : Crean
-    Profesores -- Preguntas : Crean
-    Alumnos -- Asignaturas : Toman
-    Asignaturas -- Temas : Contienen
-    Temas -- Preguntas : Contienen
-    Cuestionarios -- Temas : Contienen
-    Preguntas -- Cuestionarios : Contienen
-```
+![Classes](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/da43313b-0f1c-4048-a014-e05cd988dad8)
 
 # Casos de uso
-```mermaid
-  graph LR;
-    Profesor --> CreAs;
-    Profesor --> CreTe;
-    Profesor --> CrearPregunta;
-    Profesor --> AsigAlu;
 
-    Alumno --> VerCues;
-    Alumno --> VerTemas;
-    Alumno --> VerMisAsignatiras;
-    Alumno --> IniciarCuestionario;
-    Alumno --> ResponderPregunta;
-    Alumno --> VerPerf;
-    Alumno --> AgAmigo;
-    Alumno --> BusAmigo;
-    Alumno --> VerAmigo;
-    Alumno --> EnvSol;
+## Use cases Login
+![useCasesLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/73aa8cd5-1c07-47bc-ab36-674cc487e57d)
 
-    subgraph Systema
+## Use cases Student
+![useCasesStudent](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/002acde3-061f-4123-b967-123961df6a19)
 
-      subgraph Acciones_Profesor
-        CreAs["Crear asignatura"]
-        CreTe["Crear temas"]
-        CrearPregunta["Crear pregunta"]
-        AsigAlu["Asignar alumno a asignatura"]
-      end
+## Use cases Teacher
+![useCasesTeacher](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/eba16505-5a20-47e7-b7c8-cd4255760482)
 
-      subgraph Acciones_Alumno
-        VerMisAsignatiras["Ver mis asignaturas"]
-        VerTemas["Ver temas de asignatura"]
-        VerCues["Ver cuestionarios"]
-        IniciarCuestionario["Iniciar cuestionario"]
-        ResponderPregunta["Responder pregunta"]
-        VerPerf["Ver perfil (progreso, logros...)"]
-      end
 
-      subgraph Extras
-        BusAmigo["Buscar amigo"]
-        VerAmigo["Ver perfil amigo"]
-        EnvSol["Enviar solicitud amistad"]
-        AgAmigo["Aceptar solicitud amistad"]
-      end
-    end
-```
 # Detalle de casos de uso
+
+## Register
+![detailRegister](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/cdbe39b1-0338-49fc-9444-4cfa294401f3)
+
+
+## Login
+![detailLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/99c487d4-4287-456d-8309-61804ed94cbb)
+
 
 ## Crear asignatura
 
