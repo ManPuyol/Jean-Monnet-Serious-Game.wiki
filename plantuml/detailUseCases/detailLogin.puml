@@ -46,7 +46,7 @@ state Login {
     3 -[#green]-> [*]
 }
 
-Login -[#green]-> Dashboard
+Login -[#green]-> DASHBOARD
 
 
 @enduml

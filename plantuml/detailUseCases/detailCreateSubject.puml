@@ -1,0 +1,54 @@
+@startuml detailCreateSubject
+
+skinparam state {
+    BackgroundColor #faf4b4
+    BorderColor #c90000
+}
+
+skinparam note {
+    BackgroundColor #f5f5f5
+}
+
+skinparam linetype polyline
+
+title Detail use case create subject
+
+
+DASHBOARD -[#green]-> Create_Subject
+note on link
+    **Teacher requests:**
+    - Create subject
+end note
+
+    state Create_Subject{
+    state 1 as " "
+    state 2 as " "
+    state 3 as " "
+
+    [*] -[#green]-> 1
+    1 -[#green]-> 2
+    note on link
+        **System requests:**
+        - Name
+        - Description
+    end note
+
+    2 -[#green]-> 3
+    note on link
+        **User provides:**
+        - Name
+        - Description
+    end note
+
+    3 -[#red]-> 1
+    note on link
+        [Subject already exists]
+    end note
+
+    3 -[#green]-> [*]
+}
+
+Create_Subject-[#green]-> SUBJECT_CREATED
+
+
+@enduml

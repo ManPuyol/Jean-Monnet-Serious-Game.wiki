@@ -14,7 +14,7 @@ skinparam linetype polyline
 title Detail use case Register
 
 
-Start -[#green]-> Register 
+START -[#green]-> Register 
 note on link
   **Non registered user requests:**
   - Register user
@@ -53,7 +53,7 @@ state Register {
     3 -[#green]-> [*]
 }
 
-Register -[#green]-> Login
+Register -[#green]-> LOGIN
 
 
 @enduml
