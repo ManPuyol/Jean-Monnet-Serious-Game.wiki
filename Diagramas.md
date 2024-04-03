@@ -17,103 +17,24 @@
 # Detalle de casos de uso
 
 ## Register
-![detailRegister](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/cdbe39b1-0338-49fc-9444-4cfa294401f3)
+![detailRegister](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/bde8a354-2446-437f-9ed3-dc40dcbd643b)
 
 
 ## Login
-![detailLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/99c487d4-4287-456d-8309-61804ed94cbb)
+![detailLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/b34ec632-a7de-4c18-8846-cdcb249dca05)
 
 
 ## Crear asignatura
+![detailCreateSubject](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/fbd9fac4-cbf7-4156-b702-d9ecfdb71745)
 
-```mermaid
-stateDiagram
-
-    [*] --> CrearAsignatura : Profesor elige crear asigatura
- 
-    state CrearAsignatura {
-
-        VistaAsignatura : 🖥️
-        Paso2 : 🖥️
-        state Validacion  <<choice>> 
-        
-        [*] --> VistaAsignatura  
-        note left of VistaAsignatura
-            El sistema solicita en formulario
-            - Nombre 
-        end note
-        VistaAsignatura --> Validacion : Profesor envia formulario
-        Validacion --> VistaAsignatura : Asignatura ya exixte
-        Validacion --> Paso2 : Asignatura valida
-        note left of Paso2
-            El sistema guarda la nueva asignatura
-        end note
-        Paso2 --> [*] 
-
-    }
-
-```
 
 ## Crear tema
+![detailCreateUnit](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/ef5cd1aa-76df-4b81-9c36-814d78121938)
 
-```mermaid
-stateDiagram
-
-    CrearAsignatura --> CrearTema : Profesor elige crear tema dentro de una asignatura
- 
-    state CrearTema {
-
-        Paso1 : 🖥️
-        Paso2 : 🖥️
-        state Validacion  <<choice>> 
-        
-        [*] --> Paso1  
-        note left of Paso1
-            El sistema solicita en formulario
-            - Nombre 
-        end note
-        Paso1 --> Validacion : Profesor envia formulario
-        Validacion --> Paso1 : Tema ya existe
-        Validacion --> Paso2 : Tema valido
-        note left of Paso2
-            El sistema guarda el nuevo tema
-        end note
-        Paso2 --> [*] 
-
-    }
-
-```
 
 ## Crear pregunta
+![detailCreateQuestion](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/8e3ff012-20d0-4e72-ab0c-39be49468ac2)
 
-```mermaid
-stateDiagram
-     CrearTema --> CrearPregunta : Profesor elige crear pregunta dentro de un tema
- 
-    state CrearPregunta {
-
-        Vista : 🖥️
-        state Validacion  <<choice>> 
-        Paso2 : 🖥️
-
-        
-        [*] --> Vista  
-        note left of Vista
-            El sistema solicita en formulario
-            - Pregunta 
-            - Dificultad
-            - Respuestas posibles
-            - Respuesta correcta
-        end note
-        Vista --> Validacion : Profesor envia formulario
-        Validacion --> Vista : Pregunta ya exixte
-        Validacion --> Paso2 : Pregunta valida
-        note left of Paso2
-            El sistema guarda la nueva pregunta
-        end note
-        Paso2 --> [*] 
-    }
-```
 
 ## Ver temas
 
