@@ -15,7 +15,6 @@
 
 
 # Detalle de casos de uso
-
 ## Register
 ![detailRegister](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/bde8a354-2446-437f-9ed3-dc40dcbd643b)
 
@@ -34,7 +33,6 @@
 
 ## Crear pregunta
 ![detailCreateQuestion](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/8e3ff012-20d0-4e72-ab0c-39be49468ac2)
-
 
 ## Ver temas
 
