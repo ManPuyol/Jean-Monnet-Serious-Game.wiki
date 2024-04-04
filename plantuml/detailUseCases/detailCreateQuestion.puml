@@ -14,13 +14,13 @@ skinparam linetype polyline
 title Detail use case create question
 
 
-CREATE_UNIT -[#green]-> Create_Unit
+CREATE_UNIT -[#green]-> Create_Question
 note on link
     **Teacher requests:**
     - Create question
 end note
 
-    state Create_Unit{
+    state Create_Question{
     state 1 as " "
     state 2 as " "
     state 3 as " "
@@ -30,7 +30,7 @@ end note
     note on link
         **System requests:**
         - Question
-        - Is extra difficult
+        - Is extra difficult?
         - Possible answers
         - Correct answer(s)
     end note
@@ -39,7 +39,7 @@ end note
     note on link
         **User provides:**
         - Question
-        - Is extra difficult
+        - Is extra difficult?
         - Possible answers
         - Correct answer(s)
     end note
@@ -52,7 +52,7 @@ end note
     3 -[#green]-> [*]
 }
 
-Create_Unit-[#green]-> QUESTION_CREATED
+Create_Question-[#green]-> QUESTION_CREATED
 
 
 @enduml

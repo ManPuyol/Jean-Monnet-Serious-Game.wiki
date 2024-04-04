@@ -41,7 +41,7 @@ state Login {
 
     3 -[#red]-> 1
     note on link
-        [User and password non-existent]
+        [invalid User or password]
     end note
     3 -[#green]-> [*]
 }
