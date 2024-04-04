@@ -2,19 +2,20 @@
 
 ![Classes](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/da43313b-0f1c-4048-a014-e05cd988dad8)
 
-# Casos de uso
+# Use cases
 
-## Use cases Login
+## Login
 ![useCasesLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/73aa8cd5-1c07-47bc-ab36-674cc487e57d)
 
-## Use cases Student
+## Student
 ![useCasesStudent](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/002acde3-061f-4123-b967-123961df6a19)
 
-## Use cases Teacher
+## Teacher
 ![useCasesTeacher](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/eba16505-5a20-47e7-b7c8-cd4255760482)
 
 
-# Detalle de casos de uso
+# Use case details
+
 ## Register
 ![detailRegister](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/bde8a354-2446-437f-9ed3-dc40dcbd643b)
 
@@ -23,18 +24,18 @@
 ![detailLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/b34ec632-a7de-4c18-8846-cdcb249dca05)
 
 
-## Crear asignatura
+## Create Subject
 ![detailCreateSubject](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/fbd9fac4-cbf7-4156-b702-d9ecfdb71745)
 
 
-## Crear tema
+## Create Unit
 ![detailCreateUnit](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/ef5cd1aa-76df-4b81-9c36-814d78121938)
 
 
-## Crear pregunta
+## CreateQuestion
 ![detailCreateQuestion](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/8e3ff012-20d0-4e72-ab0c-39be49468ac2)
 
-## Ver temas
+## List Units
 
 ```mermaid
 stateDiagram
