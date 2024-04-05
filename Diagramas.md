@@ -24,15 +24,15 @@
 ![detailLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/b34ec632-a7de-4c18-8846-cdcb249dca05)
 
 
-## Create Subject
+## Create subject
 ![detailCreateSubject](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/fbd9fac4-cbf7-4156-b702-d9ecfdb71745)
 
 
-## Create Unit
+## Create unit
 ![detailCreateUnit](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/ef5cd1aa-76df-4b81-9c36-814d78121938)
 
 
-## CreateQuestion
+## Create question
 ![detailCreateQuestion](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/8e3ff012-20d0-4e72-ab0c-39be49468ac2)
 
 ## List Units
