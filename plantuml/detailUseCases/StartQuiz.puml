@@ -1,0 +1,90 @@
+@startuml detailStartQuiz
+
+skinparam state {
+  BackgroundColor #faf4b4
+  BorderColor #c90000
+}
+
+skinparam note {
+  BackgroundColor #f5f5f5
+}
+
+skinparam linetype polyline
+
+' title Detail use case start quiz
+
+DASHBOARD -[#green]-> START_QUIZ
+note on link
+  **User requests:**
+  - Start quiz
+end note
+' SubmitQuiz -[#green]-> DASHBOARD
+state START_QUIZ {
+  state " " as RequestStart
+  state " " as FetchQuiz
+  state " " as DisplayQuiz
+  state "Answer Question" as AnswerQuestion
+  state " " as SubmitQuiz
+  state " " as QuizResults
+
+  [*] -[#green]-> RequestStart
+  RequestStart -[#green]-> FetchQuiz
+  note on link
+    **System creates a quiz**
+    **based student's progress**
+  end note
+
+  FetchQuiz -[#green]-> DisplayQuiz
+  note on link
+    **System displays:**
+    - Quiz questions
+  end note
+
+  DisplayQuiz -[#green]-> AnswerQuestion
+
+  note on link
+    **User answers:**
+    - Questions
+  end note
+  
+  AnswerQuestion --> AnswerQuestion
+  
+  note on link
+    [Repeat until all questions are answered]
+  end note
+  
+  AnswerQuestion -[#green]--> SubmitQuiz
+  
+  note on link
+    **User submits:**
+    - Quiz
+  end note
+  
+  SubmitQuiz -[#green]-> QuizResults
+  note on link
+    **System displays:**
+    - Quiz results
+  end note
+  QuizResults -[#green]-> [*]
+
+}
+
+state AnswerQuestion {
+  state " " as DisplayQuestion
+  state " " as ChooseAnswer
+  [*] -[#green]-> DisplayQuestion
+  note on link
+    **System displays:**
+    - Question
+    - Posible answers
+  end note
+
+  DisplayQuestion -[#green]-> ChooseAnswer
+
+  note on link
+    **User picks:**
+    -  answer
+  end note
+}
+
+@enduml

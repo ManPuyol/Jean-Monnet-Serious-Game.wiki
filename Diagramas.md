@@ -47,75 +47,26 @@
 <div align="center">
     <img src="out\plantuml\detailUseCases\detailCreateQuestion\detailCreateQuestion.svg" alt="detailCreateQuestion"/>
 </div>
-## List Units
 
-```mermaid
-stateDiagram
-    Dashboard --> VerTemas : Alumno elige ver temas
+## List units
 
-    state VerTemas {
+<div align="center">
+    <img src="out\plantuml\detailUseCases\ListUnits\detailListUnits.png" alt="detailCreateQuestion"/>
+</div>
 
-        Vista : 🖥️
-        
-        [*] --> Vista : El sistema muestra los cuestionarios
-        Vista --> [*]
-    }
-```
+## List quizzes
 
-## Ver cuestionarios
-
-```mermaid
-stateDiagram
-    Dashboard --> VerCuestionarios : Alumno elige ver cuestionarios
-
-    state VerCuestionarios {
-
-        Vista : 🖥️
-        
-        [*] --> Vista : El sistema muestra los cuestionarios
-        Vista --> [*] 
-    }
-```
-
-## Realizar cuestionarios
-
-```mermaid
-stateDiagram
-    VerCuestionarios --> RealizarCuestionario : Alumno elige realizar un cuestionario
-
-    state RealizarCuestionario {
-
-        Vista : 🖥️
-        state Validacion  <<choice>> 
-        Paso2 : 🖥️
-        Paso3 : 🖥️
-
-        [*] --> Vista  
-        note left of Vista
-            El sistema solicita las respuestas
-            del formulario
-        end note
-        Vista --> Validacion : Usuario rellena cuestionario
-        Validacion --> Vista : No está completo
-        Validacion --> Paso2 : Cuestionario finalizado
-        note left of Paso2
-            El sistema comprueba el cuestionario
-        end note
-
-        Paso2 --> Paso3 : El sistema muestra el resultado
-
-        Paso3 --> Vista : Repite cuestionario
-
-        note left of Paso3
-            El alumno elige si repetir cuestionario
-            o navegar a otra página
-        end note
-
-        Paso3 --> [*] : Finaliza
+<div align="center">
+    <img src="out\plantuml\detailUseCases\ListQuizzes\detailListUnits.png" alt="detailCreateQuestion"/>
+</div>
 
 
-    }
-```
+## Start quiz
+
+<div align="center">
+    <img src="out\plantuml\detailUseCases\StartQuiz\detailStartQuiz.svg" alt="detailCreateQuestion"/>
+</div>
+
 
 ## Ver perfil
 
@@ -133,7 +84,7 @@ stateDiagram
 ```
 
 
-# Contexto
+# Context
 
 ## Alumno
 ```mermaid
