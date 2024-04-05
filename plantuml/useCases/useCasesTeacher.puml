@@ -6,7 +6,7 @@ left to right direction
 
 actor Teacher
 
-rectangle "Teacher's use cases"{
+rectangle "System"{
     usecase "Manage subjects" as CrS
     usecase "Manage units" as CrU
     usecase "Manage questions" as CrQ

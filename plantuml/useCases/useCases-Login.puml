@@ -7,7 +7,7 @@ left to right direction
 actor User as U
 actor Non_Registered_User as NRU
 
-rectangle "Webpage" {
+rectangle  "System" {
     usecase "Login" as login
     usecase "Register" as register
 }

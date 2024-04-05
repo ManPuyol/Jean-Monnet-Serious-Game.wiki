@@ -4,14 +4,14 @@
 
 # Use cases
 
-## Login
-![useCasesLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/73aa8cd5-1c07-47bc-ab36-674cc487e57d)
+## Authentication
+![useCasesLogin](out\plantuml\useCases\useCases-Login\useCasesLogin.png)
 
 ## Student
-![useCasesStudent](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/002acde3-061f-4123-b967-123961df6a19)
+![useCasesStudent](out\plantuml\useCases\useCasesStudent\useCasesStudent.png)
 
 ## Teacher
-![useCasesTeacher](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/eba16505-5a20-47e7-b7c8-cd4255760482)
+![useCasesTeacher](out\plantuml\useCases\useCasesTeacher\useCasesTeacher.png)
 
 
 # Use case details

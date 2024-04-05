@@ -6,7 +6,7 @@ left to right direction
 
 actor Student 
 
-rectangle "Student's use cases"{
+rectangle  "System"{
     usecase "List subjects" as SeeSub
     usecase "List subject's units" as SeeUn
     usecase "List unit's quizzes" as SeeQ
