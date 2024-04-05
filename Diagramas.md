@@ -1,40 +1,52 @@
 # Modelo del dominio
 
-![Classes](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/da43313b-0f1c-4048-a014-e05cd988dad8)
+<div align="center">
+    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/da43313b-0f1c-4048-a014-e05cd988dad8" alt="Classes"/>
+</div>
 
 # Use cases
 
 ## Authentication
-![useCasesLogin](out\plantuml\useCases\useCases-Login\useCasesLogin.png)
+<div align="center">
+    <img src="out\plantuml\useCases\useCases-Login\useCasesLogin.png" alt="useCasesLogin"/>
+</div>
 
 ## Student
-![useCasesStudent](out\plantuml\useCases\useCasesStudent\useCasesStudent.png)
+<div align="center">
+    <img src="out\plantuml\useCases\useCasesStudent\useCasesStudent.png" alt="useCasesStudent"/>
+</div>
 
 ## Teacher
-![useCasesTeacher](out\plantuml\useCases\useCasesTeacher\useCasesTeacher.png)
-
+<div align="center">
+    <img src="out\plantuml\useCases\useCasesTeacher\useCasesTeacher.png" alt="useCasesTeacher"/>
+</div>
 
 # Use case details
 
 ## Register
-![detailRegister](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/bde8a354-2446-437f-9ed3-dc40dcbd643b)
-
+<div align="center">
+    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/bde8a354-2446-437f-9ed3-dc40dcbd643b" alt="detailRegister"/>
+</div>
 
 ## Login
-![detailLogin](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/b34ec632-a7de-4c18-8846-cdcb249dca05)
-
+<div align="center">
+    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/b34ec632-a7de-4c18-8846-cdcb249dca05" alt="detailLogin"/>
+</div>
 
 ## Create subject
-![detailCreateSubject](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/fbd9fac4-cbf7-4156-b702-d9ecfdb71745)
-
+<div align="center">
+    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/fbd9fac4-cbf7-4156-b702-d9ecfdb71745" alt="detailCreateSubject"/>
+</div>
 
 ## Create unit
-![detailCreateUnit](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/ef5cd1aa-76df-4b81-9c36-814d78121938)
-
+<div align="center">
+    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/ef5cd1aa-76df-4b81-9c36-814d78121938" alt="detailCreateUnit"/>
+</div>
 
 ## Create question
-![detailCreateQuestion](https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/8e3ff012-20d0-4e72-ab0c-39be49468ac2)
-
+<div align="center">
+    <img src="out\plantuml\detailUseCases\detailCreateQuestion\detailCreateQuestion.svg" alt="detailCreateQuestion"/>
+</div>
 ## List Units
 
 ```mermaid
