@@ -1,12 +1,12 @@
 @startuml useCasesStudent
 
-title Use cases Student
+' title Use cases Student
 
 left to right direction
 
 actor Student 
 
-rectangle "Use cases student"{
+rectangle "Student's use cases"{
     usecase "List subjects" as SeeSub
     usecase "List subject's units" as SeeUn
     usecase "List unit's quizzes" as SeeQ

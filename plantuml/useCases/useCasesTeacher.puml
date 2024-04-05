@@ -1,15 +1,15 @@
 @startuml useCasesTeacher
 
-title Use cases Teacher
+' title Use cases Teacher
 
 left to right direction
 
 actor Teacher
 
-rectangle "Use cases student"{
-    usecase "Create subject" as CrS
-    usecase "Create unit" as CrU
-    usecase "Create question" as CrQ
+rectangle "Teacher's use cases"{
+    usecase "Manage subjects" as CrS
+    usecase "Manage units" as CrU
+    usecase "Manage questions" as CrQ
 }
 
 Teacher --> CrS
