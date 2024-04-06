@@ -11,7 +11,7 @@ skinparam note {
 
 skinparam linetype polyline
 
-' title Detail use case start quiz
+title Detail use case start quiz
 
 DASHBOARD -[#green]-> START_QUIZ
 note on link
@@ -31,7 +31,7 @@ state START_QUIZ {
   RequestStart -[#green]-> FetchQuiz
   note on link
     **System creates a quiz**
-    **based student's progress**
+    **based on student's progress**
   end note
 
   FetchQuiz -[#green]-> DisplayQuiz
@@ -82,8 +82,8 @@ state AnswerQuestion {
   DisplayQuestion -[#green]-> ChooseAnswer
 
   note on link
-    **User picks:**
-    -  answer
+    **User chooses:**
+    -  Answer
   end note
 }
 

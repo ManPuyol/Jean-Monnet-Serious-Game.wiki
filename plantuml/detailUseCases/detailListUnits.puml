@@ -11,21 +11,21 @@ skinparam note {
 
 skinparam linetype polyline
 
-' title Detail use case list units
+title Detail use case list units
 
-DASHBOARD -[#green]-> List_Quizzes
+DASHBOARD -[#green]-> List_Units
 note on link
     **Student requests:**
-    - the quizzes of a unit
+    - Units of a subject
 end note
 
-state List_Quizzes{
+state List_Units{
     state " " as RequestList
 
     [*] -[#green]-> RequestList
     note on link
         **System displays:**
-        - the quizzes of that unit
+        - Units of that subject
     end note
     RequestList -[#green]-> [*]
 

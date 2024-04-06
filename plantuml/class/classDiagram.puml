@@ -10,6 +10,6 @@ Subject -- Unit : Contains >
 Unit -- Quiz : Contains >
 Unit -- Question : Contains >
 Teacher -- Question : Creates >
-Question -- Quiz : Contains <
+Question -u- Quiz : Contains <
 
 @enduml

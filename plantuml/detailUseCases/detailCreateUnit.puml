@@ -13,8 +13,7 @@ skinparam linetype polyline
 
 title Detail use case create unit
 
-
-CREATE_SUBJECT -[#green]-> Create_Unit
+SUBJECT -[#green]-> Create_Unit
 note on link
     **Teacher requests from subject:**
     - Create unit

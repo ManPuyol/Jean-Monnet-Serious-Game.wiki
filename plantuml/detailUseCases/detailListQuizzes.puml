@@ -1,4 +1,4 @@
-@startuml detailListUnits
+@startuml detailListQuizzes
 
 skinparam state {
     BackgroundColor #faf4b4
@@ -11,21 +11,21 @@ skinparam note {
 
 skinparam linetype polyline
 
-' title Detail use case list subjects
+title Detail use case list quizzes
 
-DASHBOARD -[#green]-> List_Units
+DASHBOARD -[#green]-> List_Quizzes
 note on link
     **Student requests:**
-    - the units of a subject
+    - the quizzes of a unit
 end note
 
-state List_Units{
+state List_Quizzes{
     state " " as RequestList
 
     [*] -[#green]-> RequestList
     note on link
         **System displays:**
-        - the units of that subject
+        - the quizzes of that unit
     end note
     RequestList -[#green]-> [*]
 

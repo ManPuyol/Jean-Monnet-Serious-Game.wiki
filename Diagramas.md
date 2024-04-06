@@ -1,88 +1,78 @@
 # Modelo del dominio
 
 <div align="center">
-    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/da43313b-0f1c-4048-a014-e05cd988dad8" alt="Classes"/>
+    <img src="out/plantuml/class/classDiagram/Classes.svg" alt="Classes"/>
 </div>
 
 # Use cases
 
 ## Authentication
 <div align="center">
-    <img src="out\plantuml\useCases\useCases-Login\useCasesLogin.png" alt="useCasesLogin"/>
+    <img src="out/plantuml/useCases/useCases-Login/useCasesLogin.svg" alt="useCasesLogin"/>
 </div>
 
 ## Student
 <div align="center">
-    <img src="out\plantuml\useCases\useCasesStudent\useCasesStudent.png" alt="useCasesStudent"/>
+    <img src="out/plantuml/useCases/useCasesStudent/useCasesStudent.svg" alt="useCasesStudent"/>
 </div>
 
 ## Teacher
 <div align="center">
-    <img src="out\plantuml\useCases\useCasesTeacher\useCasesTeacher.png" alt="useCasesTeacher"/>
+    <img src="out/plantuml/useCases/useCasesTeacher/useCasesTeacher.svg" alt="useCasesTeacher"/>
 </div>
 
 # Use case details
 
 ## Register
 <div align="center">
-    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/bde8a354-2446-437f-9ed3-dc40dcbd643b" alt="detailRegister"/>
+    <img src="out/plantuml/detailUseCases/detailRegister/detailRegister.svg"/>
 </div>
 
 ## Login
 <div align="center">
-    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/b34ec632-a7de-4c18-8846-cdcb249dca05" alt="detailLogin"/>
+    <img src="out/plantuml/detailUseCases/detailLogin/detailLogin.svg" alt="detailLogin"/>
 </div>
 
 ## Create subject
 <div align="center">
-    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/fbd9fac4-cbf7-4156-b702-d9ecfdb71745" alt="detailCreateSubject"/>
+    <img src="out/plantuml/detailUseCases/detailCreateSubject/detailCreateSubject.svg"/>
 </div>
 
 ## Create unit
 <div align="center">
-    <img src="https://github.com/ManPuyol/Jean-Monnet-Serious-Game/assets/102489316/ef5cd1aa-76df-4b81-9c36-814d78121938" alt="detailCreateUnit"/>
+    <img src="out/plantuml/detailUseCases/detailCreateUnit/detailCreateUnit.svg"/>
 </div>
 
 ## Create question
 <div align="center">
-    <img src="out\plantuml\detailUseCases\detailCreateQuestion\detailCreateQuestion.svg" alt="detailCreateQuestion"/>
+    <img src="out\plantuml\detailUseCases\detailCreateQuestion\detailCreateQuestion.svg"/>
 </div>
 
 ## List units
 
 <div align="center">
-    <img src="out\plantuml\detailUseCases\ListUnits\detailListUnits.png" alt="detailCreateQuestion"/>
+    <img src="out/plantuml/detailUseCases/detailListUnits/detailListUnits.svg"/>
 </div>
 
 ## List quizzes
 
 <div align="center">
-    <img src="out\plantuml\detailUseCases\ListQuizzes\detailListUnits.png" alt="detailCreateQuestion"/>
+    <img src="out/plantuml/detailUseCases/detailListQuizzes/detailListQuizzes.svg"/>
 </div>
 
 
 ## Start quiz
 
 <div align="center">
-    <img src="out\plantuml\detailUseCases\StartQuiz\detailStartQuiz.svg" alt="detailCreateQuestion"/>
+    <img src="out/plantuml/detailUseCases/detailStartQuiz/detailStartQuiz.svg"/>
 </div>
 
 
 ## Ver perfil
 
-```mermaid
-stateDiagram
-    Dashboard --> VerPerfil : Alumno elige ver su perfil
-
-    state VerPerfil {
-
-        Vista : 🖥️
-        
-        [*] --> Vista  : El sistema muestra perfil del usuario
-        Vista --> [*] 
-    }
-```
-
+<div align="center">
+    <img src="out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
+</div>
 
 # Context
 
@@ -92,15 +82,11 @@ flowchart TB
     Login -->|Login| VistaAsignatura[Listando Asignaturas]
     VistaAsignatura -->|Ver temas| VistaTemas[Listando Temas]
     VistaTemas -->|Ver cuestionarios| VerCuestionarios[Listando Cuestionarios]
-    VerCuestionarios -->|Iniciar cuestionario| VistaCuestionario
-    VistaCuestionario -->|Responder preguntas| VistaCuestionario
-    VistaCuestionario -->|Ver cuestionarios| VerCuestionarios
+    VerCuestionarios -->|Iniciar cuestionario| RespondiendoCuestionario
+    RespondiendoCuestionario -->|Responder preguntas| RespondiendoCuestionario
+    RespondiendoCuestionario -->|Ver cuestionarios| VerCuestionarios
 
-    VistaAsignatura -->|Ver perfil| VistaPerfil
-    VistaPerfil -->|Aceptar solicitud amistad| VistaPerfil
-    VistaPerfil -->|Buscar amigo| BuscarAmigo[Listando Usuarios]
-    BuscarAmigo -->|Ver perfil| VistaPerfil
-    BuscarAmigo -->|Enviar solicitud amistad| BuscarAmigo
+    VistaAsignatura -->|Ver perfil| ViendoPerfil[Viendo perfil]
 ```
 
 ## Profesor
@@ -110,7 +96,6 @@ flowchart TB
     Login -->|Login| VistaAsignatura[Listando Asignaturas]
 
     VistaAsignatura -->|Crear asignatura| CrearAsignatura[ ]
-    VistaAsignatura -->|Asignar alumno a asignatura| VistaAsignatura
     VistaAsignatura -->|Eliminar asignatura| VistaAsignatura
     CrearAsignatura -->|Ver mis asignaturas| VistaAsignatura
 

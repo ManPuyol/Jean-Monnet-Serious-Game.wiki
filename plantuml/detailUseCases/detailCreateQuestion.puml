@@ -13,8 +13,7 @@ skinparam linetype polyline
 
 title Detail use case create question
 
-
-CREATE_UNIT -[#green]-> Create_Question
+UNIT -[#green]-> Create_Question
 note on link
     **Teacher requests:**
     - Create question

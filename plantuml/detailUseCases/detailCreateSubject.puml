@@ -13,7 +13,6 @@ skinparam linetype polyline
 
 title Detail use case create subject
 
-
 DASHBOARD -[#green]-> Create_Subject
 note on link
     **Teacher requests:**

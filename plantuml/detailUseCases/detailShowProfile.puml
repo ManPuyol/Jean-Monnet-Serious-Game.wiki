@@ -1,0 +1,37 @@
+@startuml detailShowProfile
+
+skinparam state {
+    BackgroundColor #faf4b4
+    BorderColor #c90000
+}
+
+skinparam note {
+    BackgroundColor #f5f5f5
+}
+
+skinparam linetype polyline
+
+title Detail show profile
+
+DASHBOARD -[#green]-> Show_profile
+note on link
+    **Student requests:**
+    - See profile
+end note
+
+state Show_profile{
+    state 1 as " "
+
+    [*] -[#green]-> 1
+
+    note on link
+        **System shows:**
+        - User's profile
+    end note
+    1 -[#green]-> [*]
+
+}
+
+Show_profile-[#green]-> PROFILE
+
+@enduml
