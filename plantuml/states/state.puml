@@ -1,0 +1,81 @@
+@startuml stateDiagram
+
+skinparam state {
+  BackgroundColor #faf4b4
+  BorderColor #c90000
+}
+
+skinparam note {
+  BackgroundColor #f5f5f5
+}
+
+skinparam linetype polyline
+
+title State diagram
+
+
+state SubjectCreation as "Subject creation"  {
+    [*] --> SubjectAdded : Subject is created
+    SubjectAdded --> [*] : Subject is saved
+}
+note right of SubjectCreation
+  Teachers create and
+  upload subjects
+end note
+
+state UnitCreation as "Unit creation"  {
+    [*] --> UnitAdded : Unit is created
+    UnitAdded --> [*] : Unit is saved
+}
+note right of UnitCreation
+  Teachers create and
+  upload units
+end note
+
+state QuestionCreation as "Question creation"  {
+    [*] --> QuestionAdded : Question is created
+    QuestionAdded --> [*] : Question is saved
+}
+note right of QuestionCreation
+  Teachers create and
+  upload questions
+end note
+
+state QuizGeneration as "Quiz Generation"  {
+    [*] --> GenerateQuiz : Selection of questions
+    GenerateQuiz--> QuizCreated : Creates a quiz
+    QuizCreated --> [*] : Available quiz
+}
+note right of QuizGeneration
+  System chooses questions
+  to create the quizzes
+end note
+
+state "Student Interaction" as StudentInteraction {
+    state "Available" as Available {
+      state "Not started" as NotStarted
+      state "In progress" as InProgress
+      state "Completed" as Completed
+      NotStarted --> InProgress : Student starts
+      InProgress --> Completed : Student sends answers
+    }
+
+    state "Reviewed" as Reviewed {
+      state "Passed" as Passed
+      state "Failed" as Failed
+      Completed -[#green]-> Passed : Enough score
+      Completed -[#red]-> Failed : Not enough score
+    }
+
+    [*] --> NotStarted : Starts quiz
+    Passed --> [*] : Archived quiz
+    Failed --> InProgress : Student tries again
+}
+
+
+SubjectCreation --> UnitCreation : Subject available
+UnitCreation --> QuestionCreation : Unit available
+QuestionCreation --> QuizGeneration : Questions available
+QuizGeneration --> StudentInteraction : Quiz generated
+
+@enduml

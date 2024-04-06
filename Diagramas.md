@@ -74,6 +74,12 @@
     <img src="out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
 </div>
 
+# State
+
+<div align="center">
+    <img src="out/plantuml/states/state/stateDiagram.svg"/>
+</div>
+
 # Context
 
 ## Alumno
