@@ -85,12 +85,14 @@
 ## Alumno
 ```mermaid
 flowchart TB 
-    Login -->|Login| VistaAsignatura[Listando Asignaturas]
-    VistaAsignatura -->|Ver temas| VistaTemas[Listando Temas]
-    VistaTemas -->|Ver cuestionarios| VerCuestionarios[Listando Cuestionarios]
+    start[Usuario no autenticado] -->|Login| Login[Usuario autenticado]
+    Login -->|Listar asignaturas| VistaAsignatura[Listando Asignaturas]
+
+    VistaAsignatura -->|Listar cuestionarios de tema| VistaTemas[Listando Temas]
+    VistaTemas -->|Listar temas de asignaturas| VerCuestionarios[Listando Cuestionarios]
     VerCuestionarios -->|Iniciar cuestionario| RespondiendoCuestionario
     RespondiendoCuestionario -->|Responder preguntas| RespondiendoCuestionario
-    RespondiendoCuestionario -->|Ver cuestionarios| VerCuestionarios
+    RespondiendoCuestionario -->|Listar cuestionarios de tema| VerCuestionarios
 
     VistaAsignatura -->|Ver perfil| ViendoPerfil[Viendo perfil]
 ```
@@ -99,22 +101,26 @@ flowchart TB
 
 ```mermaid
 flowchart TB 
-    Login -->|Login| VistaAsignatura[Listando Asignaturas]
+    start[Usuario no autenticado] -->|Login| Login[Usuario autenticado]
+    Login -->|Listar asignaturas| VistaAsignatura[Listando Asignaturas]
 
     VistaAsignatura -->|Crear asignatura| CrearAsignatura[ ]
+    VistaAsignatura -->|Editar asignatura| CrearAsignatura[ ]
     VistaAsignatura -->|Eliminar asignatura| VistaAsignatura
-    CrearAsignatura -->|Ver mis asignaturas| VistaAsignatura
+    CrearAsignatura -->|Listar asignaturas| VistaAsignatura
 
-    VistaAsignatura -->|Ver temas| VistaTemas[Listando Temas]
-    VistaTemas -->|Eliminar tema| VistaTemas
+    VistaAsignatura -->|Listar temas de asignaturas| VistaTemas[Listando Temas]
+    VistaTemas -->|Eliminar temas| VistaTemas
     VistaTemas -->|Crear tema| CrearTemas[ ]
-    CrearTemas -->|Ver temas| VistaTemas
+    VistaTemas -->|Editar tema| CrearTemas[ ]
+    CrearTemas -->|Listar temas de asignatura| VistaTemas
 
 
-    VistaTemas -->|Ver preguntas| VistaPreguntas[Vista Preguntas]
-    VistaPreguntas -->|Crear pregunta| VistaPreguntas
-    VistaPreguntas -->|Editar pregunta| VistaPreguntas
-    VistaPreguntas -->|Eliminar pregunta| VistaPreguntas
+    VistaTemas -->|Listar preguntas de tema| VistaPreguntas[Listando Preguntas]
+    VistaPreguntas -->|Eliminar preguntas| VistaPreguntas
+    VistaPreguntas -->|Crear pregunta| CrearPreguntas[ ]
+    CrearPreguntas -->|Listar preguntas de tema| VistaPreguntas
+
 ```
 # Diagrama Entidad-Relacion
 
