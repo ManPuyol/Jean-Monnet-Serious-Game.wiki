@@ -1,46 +1,46 @@
 # Modelo del dominio
 
 <div align="center">
-    <img src="out/plantuml/class/classDiagram/Classes.svg" alt="Classes"/>
+    <img src="./out/plantuml/class/classDiagram/Classes.svg" alt="Classes"/>
 </div>
 
 # Use cases
 
 ## Authentication
 <div align="center">
-    <img src="out/plantuml/useCases/useCases-Login/useCasesLogin.svg" alt="useCasesLogin"/>
+    <img src="./out/plantuml/useCases/useCases-Login/useCasesLogin.svg" alt="useCasesLogin"/>
 </div>
 
 ## Student
 <div align="center">
-    <img src="out/plantuml/useCases/useCasesStudent/useCasesStudent.svg" alt="useCasesStudent"/>
+    <img src="./out/plantuml/useCases/useCasesStudent/useCasesStudent.svg" alt="useCasesStudent"/>
 </div>
 
 ## Teacher
 <div align="center">
-    <img src="out/plantuml/useCases/useCasesTeacher/useCasesTeacher.svg" alt="useCasesTeacher"/>
+    <img src="./out/plantuml/useCases/useCasesTeacher/useCasesTeacher.svg" alt="useCasesTeacher"/>
 </div>
 
 # Use case details
 
 ## Register
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailRegister/detailRegister.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailRegister/detailRegister.svg"/>
 </div>
 
 ## Login
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailLogin/detailLogin.svg" alt="detailLogin"/>
+    <img src="./out/plantuml/detailUseCases/detailLogin/detailLogin.svg" alt="detailLogin"/>
 </div>
 
 ## Create subject
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailCreateSubject/detailCreateSubject.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailCreateSubject/detailCreateSubject.svg"/>
 </div>
 
 ## Create unit
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailCreateUnit/detailCreateUnit.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailCreateUnit/detailCreateUnit.svg"/>
 </div>
 
 ## Create question
@@ -51,33 +51,33 @@
 ## List units
 
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailListUnits/detailListUnits.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailListUnits/detailListUnits.svg"/>
 </div>
 
 ## List quizzes
 
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailListQuizzes/detailListQuizzes.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailListQuizzes/detailListQuizzes.svg"/>
 </div>
 
 
 ## Start quiz
 
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailStartQuiz/detailStartQuiz.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailStartQuiz/detailStartQuiz.svg"/>
 </div>
 
 
 ## Ver perfil
 
 <div align="center">
-    <img src="out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
 </div>
 
 # State
 
 <div align="center">
-    <img src="out/plantuml/states/state/stateDiagram.svg"/>
+    <img src="./out/plantuml/states/state/stateDiagram.svg"/>
 </div>
 
 # Context
