@@ -16,7 +16,7 @@ title Detail show profile
 DASHBOARD -[#green]-> Show_profile
 note on link
     **Student requests:**
-    - See profile
+    - View profile
 end note
 
 state Show_profile{
@@ -25,8 +25,10 @@ state Show_profile{
     [*] -[#green]-> 1
 
     note on link
-        **System shows:**
-        - User's profile
+        **System displays:**
+        - User's name
+        - User's email
+        - Achivements
     end note
     1 -[#green]-> [*]
 
