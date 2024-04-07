@@ -4,6 +4,17 @@
     <img src="./out/plantuml/class/classDiagram/Classes.svg" alt="Classes"/>
 </div>
 
+## Glosario
+
+**Usuarios**: representa a las personas que interactúan con el sistema. Pueden ser profesores o alumnos.
+**Profesores**: son usuarios con roles docentes. Tienen la capacidad de crear y gestionar contenido educativo, como asignaturas, temas y preguntas.
+**Alumnos**: son usuarios que participan en el proceso de aprendizaje. Toman asignaturas y pueden obtener logros.
+**Logros**: representan los hitos o metas alcanzadas por los alumnos. Pueden estar relacionados con el desempeño o acciones específicas.
+**Asignaturas**: son unidades de estudio o cursos. Los profesores las crean y los alumnos las toman.
+**Temas**: contenidos específicos dentro de una asignatura. Los profesores crean temas, y estos contienen preguntas.
+**Preguntas**: son elementos de evaluación. Los profesores las crean, y los Alumnos las responden.
+**Cuestionarios**: agrupaciones de preguntas utilizadas para evaluar el conocimiento de los alumnos.
+
 # Use cases
 
 ## Authentication
