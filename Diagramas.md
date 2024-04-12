@@ -194,6 +194,7 @@ erDiagram
     QUIZZES {
         int id PK
         int user_id FK
+        int unit_id FK
         smallint score
         varchar meta "Correct answer"
         date created_at
@@ -203,9 +204,8 @@ erDiagram
         int id PK
         int quiz_id FK
         int user_id FK
-        int question_id PK
-        int unit_id FK
-        int answer_id PK
+        int question_id FK
+        int answer_id FK
         boolean correct
         date created_at
         date updated_at
@@ -216,13 +216,15 @@ erDiagram
     USERS }|--|{ UNITS : unlocks
     USERS ||--|{ QUIZZES : takes
 
+    QUIZZES }|--|| UNITS : contains
     QUIZZES ||--|{ QUIZ_DETAILS : contains
     QUIZ_DETAILS ||--|| USERS : belongs
-    QUIZ_DETAILS ||--|| UNITS : contains
     QUIZ_DETAILS ||--|| QUESTIONS : contains
     QUIZ_DETAILS ||--|| ANSWERS : contains
 
     SUBJECTS ||--|{ UNITS : contains
     UNITS ||--|{ QUESTIONS : contains
-    QUESTIONS ||--|{ ANSWERS : contains
+    QUESTIONS ||--|{ ANSWERS : contains
+
+    
 ```
