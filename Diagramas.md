@@ -143,8 +143,7 @@ erDiagram
     }
     USERS {
         varchar id PK
-        string name
-        string password
+        string full_name
         string email
         string role
         date created_at
@@ -205,10 +204,8 @@ erDiagram
         int quiz_id FK
         int user_id FK
         int question_id FK
-        int answer_id FK
         boolean correct
         date created_at
-        date updated_at
     }
 
     USERS }|--|{ ACHIEVEMENTS : obtains
