@@ -8,6 +8,7 @@ actor Student
 
 rectangle  "System"{
     usecase "List subjects" as SeeSub
+    usecase "Join subject" as JoinSub
     usecase "List subject's units" as SeeUn
     usecase "List unit's quizzes" as SeeQ
     usecase "Start quiz" as StQ
@@ -21,5 +22,6 @@ Student --> SeeQ
 Student --> StQ
 Student --> AnQ
 Student --> SeeP
+Student --> JoinSub
 
 @enduml

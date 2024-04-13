@@ -142,7 +142,7 @@ erDiagram
         string language
     }
     USERS {
-        varchar id PK
+        uuid id PK
         string full_name
         string email
         string role
@@ -192,7 +192,7 @@ erDiagram
     }
     QUIZZES {
         int id PK
-        int user_id FK
+        uuid user_id FK
         int unit_id FK
         smallint score
         varchar meta "Correct answer"
@@ -202,7 +202,7 @@ erDiagram
     QUIZ_DETAILS {
         int id PK
         int quiz_id FK
-        int user_id FK
+        uuid user_id FK
         int question_id FK
         boolean correct
         date created_at
