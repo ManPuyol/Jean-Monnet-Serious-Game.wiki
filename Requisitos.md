@@ -113,30 +113,8 @@ Los requisitos funcionales de este extra son los siguientes:
 - El usuario debe poder responder a las preguntas del duelo, seleccionando una de las opciones posibles. El sistema debe validar las respuestas de los usuarios, y asignarles puntos según el número de aciertos, el tiempo empleado, y el nivel de dificultad.
 - El sistema debe mostrar a los usuarios el ranking de la sala, con la posición, el nombre, la foto, y los puntos de cada usuario. El sistema debe actualizar el ranking después de cada pregunta, y mostrar el ganador al final del duelo.
 
+### Modo repaso intensivo 
+Se crean cuestionarios con el 60% de preguntas que se hayan respondido mal anteriormente y 40% de preguntas no respondidas
 
-## Glosario
-
-### Asignatura
-
-Definición formal: _Cada una de las asignaturas que enseñan en un centro docente o forman un plan académico de estudios_.
-
-En este ámbito sería algo como una categoría específico de conocimiento, funcionando como unidad organizativa que agrupa contenido relacionado.
-
-El modelo entidad-relación sería de la siguiente forma en la estructura:
-
-### Tema
-
-Definición formal: _Cada una de las unidades de contenido en que se divide un programa de estudios o de una oposición, o un libro de texto_.
-
-En este ámbito es un área específica de contenido o conocimiento, que se aborda de manera individual dentro de cada unidad didáctica. Son pequeñas unidades que componene el plan de estudios y se centran en un conjunto particular de conceptos, habilidades o información.
-
-### Logro
-
-Reconocimiento o premio virtual que se otorga a los usuario por alcanzar ciertos hitos, objetivos o niveles dentro de la plataforma.
-Son una forma de motivar a los usuarios y recompensar el progreso, creando así una experiencia más atractiva y gratificante.
-Logros hablados:
-
-* Logros por progreso
-    * Por acabar temas/unidades didácticas
-    * Por % de aciertos en tests
-    * Por días consecutivos realizando las actividades
+### Modo repaso 
+Se crean cuestionarios con el 40% de preguntas que se hayan respondido mal anteriormente y 60% de preguntas no respondidas
