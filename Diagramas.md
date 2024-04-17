@@ -1,4 +1,14 @@
-# Modelo del dominio
+# Tabla de contenidos
+1. [Modelo de dominio](#modelo-de-dominio)
+2. [Glosario](#glosario)
+3. [Casos de uso](#casos-de-uso)
+4. [Detalle de casos de uso](#detalle-de-casos-de-uso)
+5. [Estados](#estados)
+6. [Contexto](#contexto)
+7. [Diagrama entidad-relación](#diagrama-entidad-relacion)
+
+
+# Modelo de dominio
 
 <div align="center">
     <img src="./out/plantuml/class/classDiagram/Classes.svg" alt="Classes"/>
@@ -6,16 +16,16 @@
 
 ## Glosario
 
-**Usuarios**: representa a las personas que interactúan con el sistema. Pueden ser profesores o alumnos.
-**Profesores**: son usuarios con roles docentes. Tienen la capacidad de crear y gestionar contenido educativo, como asignaturas, temas y preguntas.
-**Alumnos**: son usuarios que participan en el proceso de aprendizaje. Toman asignaturas y pueden obtener logros.
-**Logros**: representan los hitos o metas alcanzadas por los alumnos. Pueden estar relacionados con el desempeño o acciones específicas.
-**Asignaturas**: son unidades de estudio o cursos. Los profesores las crean y los alumnos las toman.
-**Temas**: contenidos específicos dentro de una asignatura. Los profesores crean temas, y estos contienen preguntas.
-**Preguntas**: son elementos de evaluación. Los profesores las crean, y los Alumnos las responden.
-**Cuestionarios**: agrupaciones de preguntas utilizadas para evaluar el conocimiento de los alumnos.
+**Usuarios**: representa a las personas que interactúan con el sistema. Pueden ser profesores o alumnos.<br>
+**Profesores**: son usuarios con roles docentes. Tienen la capacidad de crear y gestionar contenido educativo, como asignaturas, temas y preguntas.<br>
+**Alumnos**: son usuarios que participan en el proceso de aprendizaje. Cursan asignaturas, responden cuestionarios y pueden obtener logros.<br>
+**Logros**: representan los hitos o metas alcanzadas por los alumnos. Pueden estar relacionados con el desempeño o acciones específicas.<br>
+**Asignaturas**: son unidades de estudio o cursos. Los profesores las crean y los alumnos las cursan.<br>
+**Temas**: contenidos específicos dentro de una asignatura. Los profesores crean temas, y estos contienen preguntas.<br>
+**Preguntas**: son elementos de evaluación. Los profesores las crean, y los alumnos las responden mediante cuestionarios.<br>
+**Cuestionarios**: agrupaciones de preguntas utilizadas para evaluar el conocimiento de los alumnos.<br>
 
-# Use cases
+# Casos de uso
 
 ## Authentication
 <div align="center">
@@ -32,68 +42,74 @@
     <img src="./out/plantuml/useCases/useCasesTeacher/useCasesTeacher.svg" alt="useCasesTeacher"/>
 </div>
 
-# Use case details
+# Detalle de casos de uso
 
-## Register
+## Both
+
+### Register
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailRegister/detailRegister.svg"/>
 </div>
 
-## Login
+### Login
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailLogin/detailLogin.svg" alt="detailLogin"/>
 </div>
 
-## Create subject
+## Teacher
+
+### Create subject
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailCreateSubject/detailCreateSubject.svg"/>
 </div>
 
-## Create unit
+### Create unit
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailCreateUnit/detailCreateUnit.svg"/>
 </div>
 
-## Create question
+### Create question
 <div align="center">
     <img src="out\plantuml\detailUseCases\detailCreateQuestion\detailCreateQuestion.svg"/>
 </div>
 
-## List units
+## Student 
+
+### List units
 
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailListUnits/detailListUnits.svg"/>
 </div>
 
-## List quizzes
+### List quizzes
 
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailListQuizzes/detailListQuizzes.svg"/>
 </div>
 
 
-## Start quiz
+### Start quiz
 
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailStartQuiz/detailStartQuiz.svg"/>
 </div>
 
 
-## Ver perfil
+### View profile
 
 <div align="center">
     <img src="./out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
 </div>
 
-# State
+# Estados
 
 <div align="center">
     <img src="./out/plantuml/states/state/stateDiagram.svg"/>
 </div>
 
-# Context
+# Contexto
 
-## Alumno
+## Student
 ```mermaid
 flowchart TB 
     start[Usuario no autenticado] -->|Login| Login[Usuario autenticado]
@@ -108,7 +124,7 @@ flowchart TB
     VistaAsignatura -->|Ver perfil| ViendoPerfil[Viendo perfil]
 ```
 
-## Profesor
+## Teacher
 
 ```mermaid
 flowchart TB 
@@ -133,7 +149,8 @@ flowchart TB
     CrearPreguntas -->|Listar preguntas de tema| VistaPreguntas
 
 ```
-# Diagrama Entidad-Relacion
+
+# Diagrama Entidad Relacion
 
 ```mermaid
 erDiagram 
