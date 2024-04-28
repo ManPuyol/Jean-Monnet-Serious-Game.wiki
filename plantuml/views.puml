@@ -1,0 +1,50 @@
+@startuml MVC
+left to right direction
+skinparam roundCorner 15
+package Views {
+    package Auth {
+        frame SignInView
+        frame SignUpView
+
+    }
+    package Student {
+        frame StudentDashboardView
+        frame StudentProfileView
+        frame StudentSubjectsView
+        frame QuizView
+        frame AchivementsView
+        StudentDashboardView *-- StudentSubjectsView
+        StudentDashboardView *-- AchivementsView
+    }
+    package Teacher {
+        frame TeacherDashboardView
+        frame SubjectsView
+        frame UnitsView
+        frame QuestionsView
+
+        frame CreateSubjectView
+        frame EditSubjectView
+
+        frame CreateUnitView
+        frame EditUnitView
+
+        frame CreateQuestionView
+        frame EditQuestionView
+
+        TeacherDashboardView *-- SubjectsView
+        TeacherDashboardView *-- UnitsView
+        TeacherDashboardView *-- QuestionsView
+        SubjectsView -- CreateSubjectView
+        SubjectsView -- EditSubjectView
+
+        'Subjects *-- Units
+        UnitsView -- CreateUnitView
+        UnitsView -- EditUnitView
+
+        'Units *-- Questions
+        QuestionsView -- CreateQuestionView
+        QuestionsView -- EditQuestionView
+    }
+}
+
+@enduml

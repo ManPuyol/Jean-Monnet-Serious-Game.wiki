@@ -1,0 +1,17 @@
+@startuml MVC
+left to right direction
+skinparam roundCorner 15
+package Models {
+    entity Users
+    entity User_Subjects
+    entity User_Achievement
+    entity Achievements
+    entity Subjects
+    entity Units
+    entity Questions
+    entity Answers
+    entity Quizes
+    entity Students
+    entity Teachers
+}
+@enduml

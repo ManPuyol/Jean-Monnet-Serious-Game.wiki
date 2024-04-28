@@ -1,0 +1,16 @@
+@startuml MVC
+left to right direction
+skinparam roundCorner 15
+
+package Controllers {
+    control SubjectController
+    control UnitController
+    control QuestionController
+    control AuthController
+    control QuizController
+    control AchivementController
+    control UserController
+
+}
+
+@enduml
