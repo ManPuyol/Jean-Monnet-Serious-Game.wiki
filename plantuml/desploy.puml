@@ -1,0 +1,18 @@
+@startuml deploy
+left to right direction
+Node Client
+
+cloud "Vercel Cloud" {
+    Node next as "Next.js App"
+}
+
+cloud "Supabase Cloud" {
+    database DB
+}
+
+Client --> next : Sends request
+next --> DB : Queries data
+DB --> next : Returns data
+next --> Client : Returns rendered page
+
+@enduml
