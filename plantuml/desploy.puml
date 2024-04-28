@@ -7,7 +7,7 @@ cloud "Vercel Cloud" {
 }
 
 cloud "Supabase Cloud" {
-    database DB
+    database  DB as "PostgreSQL"
 }
 
 Client --> next : Sends request
