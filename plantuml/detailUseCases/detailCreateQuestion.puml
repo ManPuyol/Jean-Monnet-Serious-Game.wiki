@@ -30,8 +30,8 @@ end note
         **System requests:**
         - Question
         - Is extra difficult?
-        - Possible answers
-        - Correct answer(s)
+        - Answers
+        - Correct answer
     end note
 
     2 -[#green]-> 3
@@ -39,8 +39,8 @@ end note
         **User provides:**
         - Question
         - Is extra difficult?
-        - Possible answers
-        - Correct answer(s)
+        - Answers
+        - Correct answer
     end note
 
     3 -[#red]-> 1

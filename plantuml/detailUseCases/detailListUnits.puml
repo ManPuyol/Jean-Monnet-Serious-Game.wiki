@@ -15,8 +15,8 @@ title Detail use case list units
 
 DASHBOARD -[#green]-> List_Units
 note on link
-    **Student requests:**
-    - Units of a subject
+    **User requests:**
+    - Subject's units
 end note
 
 state List_Units{
@@ -25,7 +25,7 @@ state List_Units{
     [*] -[#green]-> RequestList
     note on link
         **System displays:**
-        - Units of that subject
+        - Subject's units
     end note
     RequestList -[#green]-> [*]
 

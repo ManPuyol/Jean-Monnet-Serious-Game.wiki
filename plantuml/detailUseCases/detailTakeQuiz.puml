@@ -13,41 +13,24 @@ skinparam linetype polyline
 
 title Detail use case start quiz
 
-DASHBOARD -[#green]-> START_QUIZ
+LIST_QUIZZES -[#green]-> Take_Quiz
 note on link
   **User requests:**
-  - Start quiz
+  - Take quiz
 end note
-' SubmitQuiz -[#green]-> DASHBOARD
-state START_QUIZ {
-  state " " as RequestStart
-  state " " as FetchQuiz
-  state " " as DisplayQuiz
+state Take_Quiz {
   state "Answer Question" as AnswerQuestion
   state " " as SubmitQuiz
-  state " " as QuizResults
+  state " " as QuizResults <<choice>>
 
-  [*] -[#green]-> RequestStart
-  RequestStart -[#green]-> FetchQuiz
-  note on link
-    **System creates a quiz**
-    **based on student's progress**
-  end note
+  [*] -[#green]-> AnswerQuestion
 
-  FetchQuiz -[#green]-> DisplayQuiz
   note on link
     **System displays:**
     - Quiz questions
   end note
-
-  DisplayQuiz -[#green]-> AnswerQuestion
-
-  note on link
-    **User answers:**
-    - Questions
-  end note
   
-  AnswerQuestion --> AnswerQuestion
+  AnswerQuestion <-- AnswerQuestion
   
   note on link
     [Repeat until all questions are answered]
@@ -65,7 +48,14 @@ state START_QUIZ {
     **System displays:**
     - Quiz results
   end note
-  QuizResults -[#green]-> [*]
+
+  note right of QuizResults
+    Result > Threshold
+  end note
+  
+  QuizResults -[#red]-> [*] : No
+  QuizResults -[#green]-> Create_Quiz : Yes
+  Create_Quiz --> [*] 
 
 }
 

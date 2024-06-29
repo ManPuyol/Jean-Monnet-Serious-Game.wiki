@@ -16,7 +16,7 @@ title Detail use case list quizzes
 DASHBOARD -[#green]-> List_Quizzes
 note on link
     **Student requests:**
-    - the quizzes of a unit
+    - Unit's quizzes
 end note
 
 state List_Quizzes{
@@ -25,7 +25,7 @@ state List_Quizzes{
     [*] -[#green]-> RequestList
     note on link
         **System displays:**
-        - the quizzes of that unit
+        - Unit's quizzes
     end note
     RequestList -[#green]-> [*]
 

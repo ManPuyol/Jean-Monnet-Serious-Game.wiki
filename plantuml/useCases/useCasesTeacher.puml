@@ -7,13 +7,36 @@ left to right direction
 actor Teacher
 
 rectangle "System"{
-    usecase "Manage subjects" as CrS
-    usecase "Manage units" as CrU
-    usecase "Manage questions" as CrQ
+    usecase "Create subject" as CreateSubject
+    usecase "List subjects" as ListSubjects
+    usecase "Edit subject" as EditSubject
+    usecase "Delete subject" as DeleteSubject
+
+    usecase "Create unit" as CreateUnit
+    usecase "List units" as ListUnits
+    usecase "Edit unit" as EditUnit
+    usecase "Delete unit" as DeleteUnit
+
+    usecase "Create question" as CreateQuestion
+    usecase "List questions" as ListQuestions
+    usecase "Edit question" as EditQuestion
+    usecase "Delete question" as DeleteQuestion
 }
 
-Teacher --> CrS
-Teacher --> CrU
-Teacher --> CrQ
+Teacher --> CreateSubject
+Teacher --> ListSubjects
+Teacher --> EditSubject
+Teacher --> DeleteSubject
+
+Teacher --> CreateUnit
+Teacher --> ListUnits
+Teacher --> EditUnit
+Teacher --> DeleteUnit
+
+Teacher --> CreateQuestion
+Teacher --> ListQuestions
+Teacher --> EditQuestion
+Teacher --> DeleteQuestion
+
 
 @enduml

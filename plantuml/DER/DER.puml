@@ -1,0 +1,119 @@
+@startuml DER
+
+entity LANGUAGE {
+    +int id
+    +string language
+}
+
+entity USERS {
+    +uuid id
+    +string full_name
+    +string email
+    +date created_at
+    +date updated_at
+}
+
+entity TEACHERS {
+    +int id
+    +uuid user_id
+}
+
+entity STUDENTS {
+    +int id
+    +uuid user_id
+}
+
+entity ACHIEVEMENTS {
+    +int id
+    +string name
+    +string description
+    +smallint threshold
+    +smallint type
+    +date created_at
+    +date updated_at
+}
+
+entity SUBJECTS {
+    +int id
+    +string name
+    +string description
+    +boolean active
+    +date created_at
+    +date updated_at
+}
+
+entity UNITS {
+    +int id
+    +string description
+    +int subject_id
+    +string name
+    +boolean active
+    +smallint questions_per_quiz
+    +date created_at
+    +date updated_at
+}
+
+entity QUESTIONS {
+    +int id
+    +int unit_id
+    +string question
+    +boolean hard
+    +boolean active
+    +date created_at
+    +date updated_at
+}
+
+entity ANSWERS {
+    +int id
+    +int question_id
+    +string answer
+    +boolean correct
+    +date created_at
+    +date updated_at
+}
+
+entity QUIZZES {
+    +int id
+    +uuid user_id
+    +int unit_id
+    +smallint score
+    +varchar meta
+    +date created_at
+    +date updated_at
+}
+
+entity QUIZ_DETAILS {
+    +int id
+    +int quiz_id
+    +uuid user_id
+    +int question_id
+    +int unit_id
+    +boolean correct
+    +date created_at
+}
+
+USERS ||-r-|| LANGUAGE : chooses
+
+USERS ||--|| TEACHERS : are
+USERS ||--|| STUDENTS : are
+
+TEACHERS }|-r-|{ SUBJECTS : creates
+STUDENTS }|-l-|{ SUBJECTS : takes
+STUDENTS }|-r-|{ ACHIEVEMENTS : obtains
+
+STUDENTS }|--|{ UNITS : unlocks
+STUDENTS ||--|{ QUIZZES : takes
+
+TEACHERS }|--|{ UNITS : creates
+TEACHERS ||--|{ ANSWERS : creates
+
+QUIZZES }|--|| UNITS : contains
+QUIZZES ||--|{ QUIZ_DETAILS : contains
+QUIZ_DETAILS ||--|| STUDENTS : belongs
+QUIZ_DETAILS ||--|| QUESTIONS : contains
+QUIZ_DETAILS ||--|| ANSWERS : contains
+
+SUBJECTS ||--|{ UNITS : contains
+UNITS ||--|{ QUESTIONS : contains
+QUESTIONS ||--|{ ANSWERS : contains
+@enduml

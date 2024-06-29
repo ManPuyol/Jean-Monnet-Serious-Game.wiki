@@ -7,21 +7,26 @@ left to right direction
 actor Student 
 
 rectangle  "System"{
-    usecase "List subjects" as SeeSub
-    usecase "Join subject" as JoinSub
-    usecase "List subject's units" as SeeUn
-    usecase "List unit's quizzes" as SeeQ
-    usecase "Start quiz" as StQ
-    usecase "Answer question" as AnQ
-    usecase "View profile" as SeeP
+    usecase "List subjects" as ListSub
+    usecase "Enroll subject" as EnrollSub
+    usecase "List subject's units" as ListUnits
+    usecase "List unit's quizzes" as ListQuizzes
+    usecase "Take quiz" as TakeQuiz
+    usecase "View profile" as ViewProfile
+    usecase "Change password" as ChangePass
+
+    usecase "Create quiz" as CreateQuiz
 }
 
-Student --> SeeSub
-Student --> SeeUn
-Student --> SeeQ
-Student --> StQ
-Student --> AnQ
-Student --> SeeP
-Student --> JoinSub
+Student --> ListSub
+Student --> ListUnits
+Student --> ListQuizzes
+Student --> TakeQuiz
+Student --> ViewProfile
+Student --> EnrollSub
+Student --> ChangePass
+
+EnrollSub ..> CreateQuiz : include
+TakeQuiz ..> CreateQuiz : include
 
 @enduml

@@ -29,6 +29,7 @@ end note
     note on link
         **System requests:**
         - Name
+        - Description
         - Questions per quiz
     end note
 
@@ -36,6 +37,7 @@ end note
     note on link
         **User provides:**
         - Name
+        - Description
         - Questions per quiz
     end note
 
