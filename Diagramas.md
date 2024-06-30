@@ -43,8 +43,7 @@
 </div>
 
 # Detalle de casos de uso
-
-## Both
+## Authentication
 
 ### Register
 <div align="center">
@@ -75,6 +74,18 @@
 
 ## Student 
 
+### List Subjects
+
+<div align="center">
+    <img src="./out/plantuml/detailUseCases/detailListSubjects/detailListSubjects.svg"/>
+</div>
+
+### Enroll Subject
+
+<div align="center">
+    <img src="./out/plantuml/detailUseCases/detailEnrollSubject/detailEnrollSubject.svg"/>
+</div>
+
 ### List units
 
 <div align="center">
@@ -88,10 +99,10 @@
 </div>
 
 
-### Start quiz
+### Take quiz
 
 <div align="center">
-    <img src="./out/plantuml/detailUseCases/detailStartQuiz/detailStartQuiz.svg"/>
+    <img src="./out/plantuml/detailUseCases/detailTakeQuiz/detailStartQuiz.svg"/>
 </div>
 
 
@@ -101,11 +112,11 @@
     <img src="./out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
 </div>
 
-# Estados
+<!-- # Estados
 
 <div align="center">
     <img src="./out/plantuml/states/state/stateDiagram.svg"/>
-</div>
+</div> -->
 
 # Contexto
 
@@ -152,93 +163,6 @@ flowchart TB
 
 # Diagrama Entidad Relacion
 
-```mermaid
-erDiagram 
-    LANGUAGE {
-        int id
-        string language
-    }
-    USERS {
-        uuid id PK
-        string full_name
-        string email
-        string role
-        date created_at
-        date updated_at
-    }    
-    ACHIEVEMENTS {
-        int id PK
-        string name
-        string description
-        date created_at
-        date updated_at
-    }
-    SUBJECTS {
-        int id PK
-        string name
-        string description
-        boolean active
-        date created_at
-        date updated_at
-    }
-    UNITS {
-        int id PK
-        int subject_id FK
-        string name
-        boolean active
-        smallint questions_per_quiz
-        date created_at
-        date updated_at
-    }
-    QUESTIONS {
-        int id PK
-        int unit_id FK
-        string question
-        boolean hard
-        boolean active
-        date created_at
-        date updated_at
-    }
-    ANSWERS {
-        int id PK
-        int question_id PK
-        string answer
-        boolean correct
-        date created_at
-        date updated_at
-    }
-    QUIZZES {
-        int id PK
-        uuid user_id FK
-        int unit_id FK
-        smallint score
-        varchar meta "Correct answer"
-        date created_at
-        date updated_at
-    }
-    QUIZ_DETAILS {
-        int id PK
-        int quiz_id FK
-        uuid user_id FK
-        int question_id FK
-        boolean correct
-        date created_at
-    }
-
-    USERS }|--|{ ACHIEVEMENTS : obtains
-    USERS }|--|{ SUBJECTS : takes
-    USERS }|--|{ UNITS : unlocks
-    USERS ||--|{ QUIZZES : takes
-
-    QUIZZES }|--|| UNITS : contains
-    QUIZZES ||--|{ QUIZ_DETAILS : contains
-    QUIZ_DETAILS ||--|| USERS : belongs
-    QUIZ_DETAILS ||--|| QUESTIONS : contains
-    QUIZ_DETAILS ||--|| ANSWERS : contains
-
-    SUBJECTS ||--|{ UNITS : contains
-    UNITS ||--|{ QUESTIONS : contains
-    QUESTIONS ||--|{ ANSWERS : contains
-
-    
-```
+<div align="center">
+    <img src="out\plantuml\DER\DER\DER.svg"/>
+</div>
