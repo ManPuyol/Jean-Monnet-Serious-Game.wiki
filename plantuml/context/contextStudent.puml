@@ -1,0 +1,27 @@
+@startuml contextStudent
+
+skinparam ArrowColor #2C3E50
+skinparam ArrowThickness 1
+skinparam ArrowFontColor #2C3E50 
+skinparam ArrowMessageAlignment right
+skinparam ArrowMargin 10
+
+
+state "Non authenticated User" as start
+state "Authenticated User" as Login
+state "Listing Subjects" as ViewSubjects
+state "Listing units" as ViewUnits
+state "Listing Quizzes" as ViewQuizzes
+state "Answering Quiz" as AnsweringQuiz
+state "Viewing Profile" as ViewingProfile
+
+start --> Login :  Login
+Login --> ViewSubjects :  List subjects
+ViewSubjects --> ViewUnits :   List unit quizzes
+ViewUnits --> ViewQuizzes :   List subject units
+ViewQuizzes --> AnsweringQuiz :   Take quiz
+AnsweringQuiz --> AnsweringQuiz :  Answer questions
+AnsweringQuiz --> ViewQuizzes :  List unit quizzes
+ViewSubjects --> ViewingProfile :  View profile
+
+@enduml
