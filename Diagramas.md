@@ -160,6 +160,23 @@ flowchart TB
     CrearPreguntas -->|Listar preguntas de tema| VistaPreguntas
 
 ```
+# Models
+
+<div align="center">
+    <img src="./out/plantuml/models/MVC.svg"/>
+</div>
+
+# Views
+
+<div align="center">
+    <img src="./out/plantuml/views/MVC.svg"/>
+</div>
+
+# Controllers
+
+<div align="center">
+    <img src="./out/plantuml/controllers/MVC.svg"/>
+</div>
 
 # Diagrama Entidad Relacion
 
