@@ -1,16 +1,24 @@
 @startuml MVC
 left to right direction
-skinparam roundCorner 15
-
+skinparam {
+    BoundaryBackgroundColor #629EF9
+    BoundaryBorderColor black
+    BoundaryFontSize 12
+    BoundarySize 10
+    ControlBackgroundColor #b5bd68
+    ControlBorderColor #718c00
+    EntityBackgroundColor #F2AC4E
+    EntityBorderColor black
+}
 package Controllers {
-    control SubjectController
-    control UnitController
-    control QuestionController
     control AuthController
-    control QuizController
-    control AchivementController
     control UserController
-
+    control SubjectsController
+    control UnitsController
+    control QuestionsController
+    control QuizzesController
+    control AchivementController
+    control ProfilesController
 }
 
 @enduml

@@ -1,16 +1,25 @@
 @startuml MVC
-left to right direction
-skinparam roundCorner 15
+skinparam {
+    BoundaryBackgroundColor #629EF9
+    BoundaryBorderColor black
+    BoundaryFontSize 12
+    BoundarySize 10
+    ControlBackgroundColor #b5bd68
+    ControlBorderColor #718c00
+    EntityBackgroundColor #F2AC4E
+    EntityBorderColor black
+}
 package Models {
     entity Users
     entity User_Subjects
     entity User_Achievement
-    entity Achievements
     entity Subjects
     entity Units
     entity Questions
     entity Answers
-    entity Quizes
+    entity Quizzes
+    entity Quiz_Details
+    entity Achievements    
     entity Students
     entity Teachers
 }

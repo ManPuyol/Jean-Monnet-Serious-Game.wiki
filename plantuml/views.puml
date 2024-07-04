@@ -1,49 +1,57 @@
 @startuml MVC
 left to right direction
-skinparam roundCorner 15
+skinparam {
+    BoundaryBackgroundColor #629EF9
+    BoundaryBorderColor black
+    BoundaryFontSize 12
+    BoundarySize 10
+    ControlBackgroundColor #b5bd68
+    ControlBorderColor #718c00
+    EntityBackgroundColor #F2AC4E
+    EntityBorderColor black
+}
+
 package Views {
     package Auth {
-        frame SignInView
-        frame SignUpView
-
+        boundary SignInView
+        boundary SignUpView
     }
     package Student {
-        frame StudentDashboardView
-        frame StudentProfileView
-        frame StudentSubjectsView
-        frame QuizView
-        frame AchivementsView
-        StudentDashboardView *-- StudentSubjectsView
-        StudentDashboardView *-- AchivementsView
+        boundary StudentDashboardView
+        boundary StudentProfileView
+        boundary StudentSubjectsView
+        boundary QuizView
+        boundary AchivementsView
+        StudentDashboardView o-- StudentSubjectsView
+        StudentProfileView o-- AchivementsView
     }
     package Teacher {
-        frame TeacherDashboardView
-        frame SubjectsView
-        frame UnitsView
-        frame QuestionsView
+        boundary TeacherDashboardView
+        boundary SubjectsView
+        boundary UnitsView
+        boundary QuestionsView
+        TeacherDashboardView o-- SubjectsView
+        SubjectsView o-d- UnitsView
 
-        frame CreateSubjectView
-        frame EditSubjectView
+        boundary CreateSubjectView
+        SubjectsView o-r- CreateSubjectView
+        boundary EditSubjectView
+        SubjectsView o-- EditSubjectView
 
-        frame CreateUnitView
-        frame EditUnitView
+        boundary CreateUnitView
+        boundary EditUnitView
 
-        frame CreateQuestionView
-        frame EditQuestionView
+        boundary CreateQuestionView
+        boundary EditQuestionView
 
-        TeacherDashboardView *-- SubjectsView
-        TeacherDashboardView *-- UnitsView
-        TeacherDashboardView *-- QuestionsView
-        SubjectsView -- CreateSubjectView
-        SubjectsView -- EditSubjectView
 
         'Subjects *-- Units
-        UnitsView -- CreateUnitView
-        UnitsView -- EditUnitView
+        UnitsView o-- CreateUnitView
+        UnitsView o-- EditUnitView
 
         'Units *-- Questions
-        QuestionsView -- CreateQuestionView
-        QuestionsView -- EditQuestionView
+        QuestionsView o-- CreateQuestionView
+        QuestionsView o-- EditQuestionView
     }
 }
 
