@@ -12,12 +12,12 @@ skinparam {
 }
 package Controllers {
     control AuthController
-    control UserController
+    control UsersController
     control SubjectsController
     control UnitsController
     control QuestionsController
     control QuizzesController
-    control AchivementController
+    control AchievementsController
     control ProfilesController
 }
 
