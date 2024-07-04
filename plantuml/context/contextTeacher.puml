@@ -1,0 +1,36 @@
+@startuml contextTeacher
+
+skinparam ArrowColor #2C3E50
+skinparam ArrowThickness 1
+skinparam ArrowFontColor #2C3E50 
+skinparam ArrowMessageAlignment right
+skinparam ArrowMargin 10
+
+
+state "Non authenticated User" as start
+state "Authenticated User" as Login
+state "Listing Subjects" as ViewSubjects
+state " " as DeadPointSubject
+state "Listing units" as ViewUnits
+state " " as DeadPointUnit
+state "Listing questions" as ViewQuestions
+state " " as DeadPointQuestion
+
+start --> Login : Login
+Login --> ViewSubjects : List subjects
+ViewSubjects --> ViewSubjects : Delete subject
+ViewSubjects --> DeadPointSubject : Create subject
+ViewSubjects --> DeadPointSubject : Edit subject
+DeadPointSubject --> ViewSubjects : List subjects
+ViewSubjects --> ViewUnits : List subject's units
+ViewUnits --> ViewUnits : Delete unit
+ViewUnits --> DeadPointUnit : Create unit
+ViewUnits --> DeadPointUnit : Edit unit
+DeadPointUnit --> ViewUnits : List subject's units
+ViewUnits --> ViewQuestions : List unit's questions
+ViewQuestions --> ViewQuestions : Delete question
+ViewQuestions --> DeadPointQuestion : Create question
+DeadPointQuestion --> ViewQuestions : List unit's questions
+
+
+@enduml
