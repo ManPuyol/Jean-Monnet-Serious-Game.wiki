@@ -13,13 +13,13 @@ skinparam linetype polyline
 
 title Detail use case list questions
 
-LIST_SUBJECTS -[#green]-> Enroll_Subject
+LIST_SUBJECTS -[#green]-> ENROLL_SUBJECT
 note on link
     **User requests:**
     - Enroll subject
 end note
 
-state Enroll_Subject {
+state ENROLL_SUBJECT {
     state " " as RequestList
 
     [*] -[#green]-> RequestList

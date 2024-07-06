@@ -13,12 +13,12 @@ skinparam linetype polyline
 
 title Detail use case start quiz
 
-LIST_QUIZZES -[#green]-> Take_Quiz
+LIST_QUIZZES -[#green]-> TAKE_QUIZ
 note on link
   **User requests:**
   - Take quiz
 end note
-state Take_Quiz {
+state TAKE_QUIZ {
   state "Answer Question" as AnswerQuestion
   state " " as SubmitQuiz
   state " " as QuizResults <<choice>>
@@ -54,8 +54,8 @@ state Take_Quiz {
   end note
   
   QuizResults -[#red]-> [*] : No
-  QuizResults -[#green]-> Create_Quiz : Yes
-  Create_Quiz --> [*] 
+  QuizResults -[#green]-> CREATE_QUIZ : Yes
+  CREATE_QUIZ --> [*] 
 
 }
 

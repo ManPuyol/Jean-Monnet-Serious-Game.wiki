@@ -112,6 +112,13 @@
     <img src="./out/plantuml/detailUseCases/detailShowProfile/detailShowProfile.svg"/>
 </div>
 
+## System
+
+### Create quiz
+
+<div align="center">
+    <img src="./out/plantuml/detailUseCases/detailCreateQuiz/detailCreateQuestion.svg"/>
+</div>
 <!-- # Estados
 
 <div align="center">

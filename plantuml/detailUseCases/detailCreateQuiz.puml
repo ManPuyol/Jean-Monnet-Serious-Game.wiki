@@ -1,0 +1,53 @@
+@startuml detailCreateQuestion
+
+skinparam state {
+    BackgroundColor #faf4b4
+    BorderColor #c90000
+}
+
+skinparam note {
+    BackgroundColor #f5f5f5
+}
+
+skinparam linetype polyline
+
+title Detail use case create question
+
+TAKE_QUIZ -[#green]-> CREATE_QUIZ
+ENROLL_SUBJECT -[#green]-> CREATE_QUIZ
+
+state CREATE_QUIZ{
+
+    state CountRemainingQuestions <<choice>>
+    state " " as CreateQuizCurrentUnit
+    state FindNextUnit <<choice>>
+    state " " as CreateQuizNextUnit
+
+    [*] -[#green]->  CountRemainingQuestions
+
+    note on link
+        **System counts active questions not yet answered in current unit**
+    end note
+
+    CountRemainingQuestions -down[#green]-> CreateQuizCurrentUnit : [Remaining questions > 0]
+    CreateQuizCurrentUnit -[#green]->  [*]
+
+    note on link
+        **System creates a new quiz for the current unit**
+    end note
+
+    CountRemainingQuestions -right[#green]-> FindNextUnit : [Remaining questions = 0]
+    FindNextUnit -[#green]-> CreateQuizNextUnit : [Next unit found]
+
+    FindNextUnit -[#red]-> [*] : [No next unit found]
+
+    note right of FindNextUnit
+        Find the next available unit for quiz creation
+    end note
+
+    CreateQuizNextUnit -[#green]->  [*]
+    note on link
+        **System creates a new quiz for the next available unit**
+    end note
+}
+@endumlml
